@@ -18,8 +18,8 @@ Download/extract the branch ZIP or check out the review branch. From the extract
 - Original repo snapshot: 16/17 structural/security/isolation tests passed; pre-existing failure was a selector expecting the legacy PEIS skip-link class on Lucevia. Revised test checks the actual skip-to-main link across each page.
 - Candidate: 22/22 structural, navigation, anchor, identity, policy, linked-asset, pricing parity and security/isolation checks passed (all direct Python test functions executed; pytest not installed in the test environment).
 - Integrated calculator: 8,621 simulated-JavaScript scenarios / 29,992 assertions passed. Exact prior calculator script SHA-256: `349063503cb157b268fa1891c81c198bf797b7ede784b0180e99fb8be6566695`.
-- Old product pages' main body content preserved, except privacy/terms additions and relocation of the previous home/about. Existing form handler code remains untouched.
-- Local browser engine unavailable. Actual browser visual rendering, accessibility/keyboard interaction, native downloads/import/print, live HTTPS behavior, and any existing host preview/production deployment must be checked before publishing. No live intake or real payments were attempted.
+- Old product pages' main body content preserved, except privacy/terms additions, beta confirmation wording and relocation of the previous home/about. The existing PEIS beta handler was corrected to distinguish local export, endpoint acknowledgment and owner-preview-only status. It never reports a successful receipt on network or HTTP failure; the server routing function is unchanged. The backend receipt and its actual delivery remain unverified.
+- Local browser engine unavailable. Actual browser visual rendering, accessibility/keyboard interaction, native downloads/import/print, live HTTPS behavior, and any existing host preview/production deployment must be checked before publishing. No live intake or real payments were attempted. 9/9 separate synthetic beta handler scenarios passed, covering the local, invalid response, acknowledged and owner-preview paths.
 
 ## Owner review
 1. Home and company identity.

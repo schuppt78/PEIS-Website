@@ -81,6 +81,7 @@ Then open your browser to `http://localhost:8000`.
 # Run all automated website verification tests
 pytest tests/test_website.py tests/test_security.py tests/test_isolation.py tests/test_corporate_integration.py -v
 node tests/test_configurator.cjs
+node tests/test_beta_handler.cjs
 ```
 
 ---
