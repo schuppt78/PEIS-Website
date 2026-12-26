@@ -1,15 +1,15 @@
-# PEIS Public Website — PEIS Intelligence LLC
+# PEIS Intelligence LLC — Corporate Website and Product Pages
 
-Welcome to the standalone public website repository for the **Project Evaluation Intelligence System (PEIS)**, developed and operated by **PEIS Intelligence LLC**.
+This repository contains the corporate site for **PEIS Intelligence LLC**, including its development services, project quote configurator and the original product-specific PEIS and Lucevia content.
 
-This repository hosts the official marketing, informational, validation reporting, and Founding Beta recruitment platform at `https://peisintel.com`.
+The intended production domain remains `https://peisintel.com`. The corporate redesign is a review candidate and must not be merged or published before owner approval.
 
 ---
 
 ## 🔒 Configuration Control & Isolation
 This project is strictly isolated from the core analytical software repository. In accordance with governing directives:
 * Zero modifications have been or will be made to core analytical modules.
-* Zero references to unrelated external applications or roadmaps are present in this repository.
+* Corporate development services are separated from the existing product evaluations. The PEIS and Lucevia product content is retained; additional internal product names, client identities and private assets are not introduced.
 * The website operates as an independent, lightweight, high-performance static web property with zero runtime dependencies on the PEIS backend.
 
 ---
@@ -18,7 +18,13 @@ This project is strictly isolated from the core analytical software repository. 
 
 ```
 PEIS Website/
-├── index.html                     # Home page (Core problem, intelligence chain, CTAs)
+├── index.html                     # Corporate homepage
+├── services.html                  # Development services and indicative pricing
+├── products.html                  # PEIS and Lucevia product directory
+├── portfolio.html                 # Illustrative and anonymized project types
+├── project-quote.html             # Interactive pricing and client intake (local exports)
+├── peis-overview.html             # Preserved previous PEIS product homepage
+├── peis-mission.html              # Preserved PEIS-specific mission page
 ├── product.html                   # Product overview (13 core analytical pillars)
 ├── how-it-works.html              # 8-stage evaluation pipeline & provenance
 ├── capabilities.html              # Operational vs planned capability matrix
@@ -26,7 +32,7 @@ PEIS Website/
 ├── validation.html                # Internal validation baseline & limitations
 ├── security.html                  # Enterprise security principles & data governance
 ├── founding-beta.html             # Application-based beta intake portal
-├── about.html                     # Mission & development philosophy (PEIS Intelligence LLC)
+├── about.html                     # Corporate mission and development philosophy
 ├── contact.html                   # Professional contact channels (contact@peisintel.com)
 ├── privacy.html                   # Website Privacy Policy
 ├── terms.html                     # Website Terms of Use
@@ -73,7 +79,8 @@ Then open your browser to `http://localhost:8000`.
 
 ```powershell
 # Run all automated website verification tests
-pytest tests/test_website.py tests/test_security.py tests/test_isolation.py -v
+pytest tests/test_website.py tests/test_security.py tests/test_isolation.py tests/test_corporate_integration.py -v
+node tests/test_configurator.cjs
 ```
 
 ---
@@ -92,3 +99,8 @@ pytest tests/test_website.py tests/test_security.py tests/test_isolation.py -v
 * [Founding Beta Feedback Architecture](docs/BETA_FEEDBACK_ARCHITECTURE.md)
 * [Changelog](docs/CHANGELOG.md)
 * [Version Info](docs/VERSION.md)
+
+
+## Corporate redesign review
+
+See [review and acceptance checklist](docs/CORPORATE_REDESIGN_REVIEW.md). The quote tool does not submit or persist client data on a server. It supports local export, import, and explicit manual delivery by email. The existing beta workflow is separate.

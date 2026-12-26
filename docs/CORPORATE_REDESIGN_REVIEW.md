@@ -1,0 +1,31 @@
+# Corporate website redesign — owner review candidate
+**December 26, 2026.** Production publishing remains on hold pending owner approval and browser acceptance.
+
+## Preview
+Download/extract the branch ZIP or check out the review branch. From the extracted folder open `index.html` in a desktop browser; the pages and quote tool are static. Alternatively, run `python -m http.server 8000` from the folder and open `http://localhost:8000`. Do not submit a real beta application during review. The legacy beta API is not available from an offline static preview.
+
+## Changed
+- Company-first home page, corporate navigation and consistent footer, dedicated services, products, portfolio, about, contact, and project quote pages.
+- The previous PEIS homepage and product mission are preserved at `peis-overview.html` and `peis-mission.html`. All other existing PEIS and Lucevia technical and beta pages remain at their prior routes. Known old homepage fragments redirect only to the preserved PEIS overview.
+- Reuses the previously verified calculator's JavaScript byte-for-byte. Integrates branding/navigation and explicit manual handoff via email. Pricing categories, features, vendor costs, quantities, guided setup, exports/imports, and maintenance rules are unchanged. No client entry is automatically submitted, emailed, stored online or charged. No external libraries are loaded by the quote page.
+- Public pricing guide is derived from the approved planning catalog and verified against it. No complex, regulated or custom work is automatically committed. The advanced business portal band is $3,500–$5,000.
+- Clients buy, own and directly pay for third-party services. Optional guidance is billed separately. Preliminary estimates are subject to requirements, design/workflow and feasibility review.
+- Portfolio examples are explicitly illustrative and anonymized: no private client names, logos, records or unapproved product brand names are disclosed. PEIS and Lucevia are described as under controlled evaluation, not released production software.
+- Privacy and terms include proposed narrow additions describing local intake export and preliminary fees; owner should review before release. Unrelated existing app legal/support pages and deployment configuration are untouched.
+- Existing security headers/configuration and backend routes are not changed. No additional hosting, subscriptions or payment services are added.
+
+## Automated evidence
+- Original repo snapshot: 16/17 structural/security/isolation tests passed; pre-existing failure was a selector expecting the legacy PEIS skip-link class on Lucevia. Revised test checks the actual skip-to-main link across each page.
+- Candidate: 22/22 structural, navigation, anchor, identity, policy, linked-asset, pricing parity and security/isolation checks passed (all direct Python test functions executed; pytest not installed in the test environment).
+- Integrated calculator: 8,621 simulated-JavaScript scenarios / 29,992 assertions passed. Exact prior calculator script SHA-256: `349063503cb157b268fa1891c81c198bf797b7ede784b0180e99fb8be6566695`.
+- Old product pages' main body content preserved, except privacy/terms additions and relocation of the previous home/about. Existing form handler code remains untouched.
+- Local browser engine unavailable. Actual browser visual rendering, accessibility/keyboard interaction, native downloads/import/print, live HTTPS behavior, and any existing host preview/production deployment must be checked before publishing. No live intake or real payments were attempted.
+
+## Owner review
+1. Home and company identity.
+2. Service packages, prices and limits, including whether the proposed $3,500–$5,000 custom portal band is acceptable.
+3. Products and evaluation status; approve any further internal product names separately.
+4. Portfolio examples; approve any named client references separately.
+5. Configure an example website, desktop project and private app. Check estimate and vendor costs. Export and resume an intake. Confirm no automatic submission or charge.
+6. Review terms/privacy, mobile layouts and the PEIS/Lucevia navigation. Approve or request changes.
+7. After approval only, confirm production hosting settings, attempt a staged browser acceptance pass, merge the review branch and verify the live URL. Do not rely on a draft PR as proof of live release.

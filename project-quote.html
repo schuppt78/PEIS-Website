@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request a Project Quote | PEIS Intelligence LLC</title><meta name="description" content="Configure your website, desktop or private application project and view preliminary pricing. Export the intake for review."><link rel="canonical" href="https://peisintel.com/project-quote.html">
+<style>
+:root{--ink:#172d40;--muted:#586b79;--brand:#254963;--blue:#416f8c;--line:#d6e0e7;--panel:#fff;--bg:#f3f6f8;--accent:#eef4f7;--good:#226044;--warn:#8b5019;--radius:13px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);padding:20px 0}.shell{max-width:1280px;padding:0 26px;margin:auto}.brand{font-weight:850;letter-spacing:.055em;font-size:15px;color:var(--brand)}h1{font-size:32px;line-height:1.13;margin:8px 0 6px;letter-spacing:-.03em}h2{font-size:22px;line-height:1.2;letter-spacing:-.015em;margin:0 0 12px}h3{font-size:16px;margin:0 0 5px}p{margin:0 0 12px}.muted,small{color:var(--muted)}.layout>div,.layout>aside{min-width:0}.layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px;align-items:start;padding-top:24px;padding-bottom:32px}
+section,.summary{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 1px 2px #18304408;margin-bottom:18px}aside{position:sticky;top:15px}.eyebrow{font-size:12px;color:var(--blue);font-weight:800;letter-spacing:.05em;text-transform:uppercase;margin:0 0 7px}.section-title{display:flex;gap:10px;align-items:center;margin-bottom:9px}.num{display:inline-flex;align-items:center;justify-content:center;background:#e8f0f5;color:var(--brand);font-weight:750;border-radius:7px;width:29px;height:29px;font-size:14px;flex:none}.section-title h2{margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.card{display:block;border:1px solid var(--line);border-radius:10px;padding:13px;cursor:pointer;background:#fff}.card:hover{border-color:#8eafc1}.card.selected{border:2px solid var(--blue);padding:12px;background:#f5f9fb}.card input{accent-color:var(--brand);margin:0 8px 0 0}.card strong{font-size:15px}.cost{font-weight:800;color:var(--brand);font-size:17px;display:block;margin:4px 0}.card .desc{display:block;color:var(--muted);font-size:13px}.choice{display:flex;align-items:start;gap:8px}.features{display:grid;grid-template-columns:1fr;gap:8px}.lineitem{border:1px solid var(--line);border-radius:9px;padding:11px;display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center}.lineitem .sub{font-size:12px;color:var(--muted)}.lineitem .price{font-weight:700;color:var(--brand);white-space:nowrap}.lineitem .choose{display:flex;align-items:center;gap:6px}.lineitem input[type=number]{width:61px;padding:7px}.lineitem .included{font-size:12px;color:var(--good);background:#eaf5ee;border-radius:6px;padding:4px 7px;font-weight:750;white-space:nowrap}
+label.field{display:block;font-size:13px;color:var(--ink);font-weight:700;margin:0}label.field span{display:block;margin-bottom:5px}.field input,.field textarea,.field select,input[type=number],select{width:100%;box-sizing:border-box;background:#fff;border:1px solid #aebec9;border-radius:7px;min-height:40px;padding:9px;font:inherit;color:var(--ink)}textarea{resize:vertical;min-height:92px}input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid #b8d9ec;outline-offset:2px}input[type=checkbox],input[type=radio]{accent-color:var(--brand);width:17px;height:17px;flex:none;margin-top:2px}button{background:var(--brand);color:white;border:1px solid var(--brand);border-radius:8px;font:inherit;font-weight:750;padding:10px 15px;cursor:pointer}button:hover{background:#19384e}button.secondary{background:white;color:var(--brand);border-color:#9aafbd}button.secondary:hover{background:var(--accent)}button.small{padding:6px 10px;font-size:13px}button.remove{background:#fff;color:#a13737;border-color:#e1baba}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.note{background:#f1f6f8;border-left:3px solid var(--blue);padding:12px 13px;border-radius:7px;margin:12px 0;color:#334b5d;font-size:13px}.warn{background:#fff5e8;border-color:#c28c4f;color:#755023}.details-card{border:1px solid var(--line);border-radius:10px;padding:14px;margin:10px 0}.details-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.details-head h3{margin:0}.full{grid-column:1/-1}.totals{font-size:13px}.grand{font-size:30px;font-weight:850;line-height:1.15;letter-spacing:-.035em;color:var(--brand);margin:6px 0}.summary h2{font-size:18px}.summary .metric{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding:7px 0}.summary .metric span:last-child{text-align:right;font-weight:700}.summary ul{list-style:none;margin:8px 0;padding:0}.summary li{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:6px 0;border-bottom:1px solid #e7edf1}.summary li span:last-child{font-weight:650;text-align:right;white-space:nowrap}.summary .sep{border:0;border-top:1px solid var(--line);margin:12px 0}.sticky-links{display:flex;flex-direction:column;gap:7px}.sticky-links a{color:var(--brand);text-decoration:none;font-weight:650;font-size:13px}.sticky-links a:hover{text-decoration:underline}.checkbox{display:flex;gap:9px;align-items:flex-start;margin:12px 0;color:var(--ink);font-size:14px}.price-inline{font-weight:750;color:var(--brand)} .status{font-weight:700;color:var(--warn);font-size:13px}.status.ready{color:var(--good)}.summary .mini{color:var(--muted);font-size:12px}.purchase-table{width:100%;border-collapse:collapse;margin:10px 0}.purchase-table th,.purchase-table td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;font-size:13px}.purchase-table th{background:var(--accent);font-size:12px;color:var(--brand)}.purchase-table input,.purchase-table select{min-width:100px;min-height:36px;padding:6px}.purchase-table input{max-width:130px}.pill{font-weight:750;font-size:12px;border-radius:999px;padding:3px 9px;background:var(--accent);color:var(--brand)}#printReport{display:none}footer{color:var(--muted);font-size:12px;padding:16px 0 35px}.mobile-price{display:none}
+.summary{max-height:calc(100vh - 35px);overflow:auto}.details-card summary{cursor:pointer}.completion-mini{font-size:12px;color:var(--warn);font-weight:700;white-space:nowrap}.completion-mini.ready{color:var(--good)}.qty-error{color:#9a2525;font-size:12px;font-weight:750}.card-tools{margin:0 0 10px;display:flex;justify-content:flex-end}.table-scroll{overflow-x:auto;max-width:100%;margin-top:8px}.purchase-table{min-width:735px}.purchase-table input[type=text]{width:100%;border:1px solid #aebec9;border-radius:7px;padding:7px;font:inherit}.vendor-status{display:block;font-size:11px;margin-top:3px}.vendor-remove{margin-top:5px}.details-card:not([open]) .details-head{margin-bottom:0} .details-head{display:flex;gap:9px;flex-wrap:wrap;list-style-position:inside}.details-head::before{content:"▸";color:var(--brand)}.details-card[open]>.details-head::before{content:"▾"}.details-head strong{flex:1}.details-head::-webkit-details-marker{display:none}.summary li span:first-child{min-width:0;overflow-wrap:anywhere}.lineitem{min-width:0}.lineitem .price{white-space:normal;text-align:right}@media(max-width:920px){body{padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}.mobile-price{position:fixed;display:flex;bottom:0;left:0;right:0;z-index:50;align-items:center;justify-content:space-between;gap:10px;background:var(--brand);color:white;padding:10px 15px calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -2px 8px #102b4220}.mobile-price strong{font-size:18px;line-height:1.15;display:block}.mobile-price small{color:#e7eff4}.mobile-price>div{min-width:0}.mobile-price strong{overflow-wrap:anywhere}.mobile-price a{color:white;font-weight:750;text-decoration:underline;white-space:nowrap}.layout{grid-template-columns:1fr}aside{position:relative;top:auto;grid-row:1}.summary{margin-bottom:0;max-height:none;overflow:visible}.sticky-links{display:none}.summary .grand{font-size:26px}.summary .mini{margin-bottom:0}}
+@media(max-width:600px){.shell{padding:0 13px}.layout{gap:14px;padding-top:12px}h1{font-size:26px}section,.summary{padding:16px;border-radius:10px}.grid,.grid3{grid-template-columns:1fr}.lineitem{grid-template-columns:1fr auto}.lineitem .choose{grid-column:1/-1}.lineitem input[type=number]{width:70px}.purchase-table{display:table}.grand{font-size:27px}}
+@media print{body{background:white;color:#111;font-size:11pt}header,main,footer,.mobile-price{display:none!important}#printReport{display:block!important;padding:.2in;white-space:pre-wrap;overflow-wrap:anywhere;font:11pt/1.45 system-ui,sans-serif} @page{margin:.55in}}
+
+/* PEIS Intelligence LLC corporate navigation and editorial system. */
+:root{--corp-ink:#13263b;--corp-muted:#506577;--corp-green:#09685e;--corp-teal:#75e2cb;--corp-line:#d9e3e3;--corp-tint:#f1f6f4;--corp-white:#fff;--corp-navy:#101f30}
+.corporate-page{margin:0;color:var(--corp-ink);background:#fff;font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.corporate-page *,.corp-header *,.corp-footer *,.corp-subnav *{box-sizing:border-box}
+.corp-wrap{width:min(1180px,calc(100% - 56px));margin-inline:auto}
+.corp-skip{position:absolute;left:-9999px;top:8px;z-index:1000;background:#fff;color:#13263b;border:2px solid var(--corp-green);padding:10px 14px}
+.corp-skip:focus{left:12px}
+.corp-header{background:#fff;border-bottom:1px solid var(--corp-line);color:var(--corp-ink)}
+.corp-header-inner{display:flex;align-items:center;justify-content:space-between;gap:25px;min-height:76px;padding-block:12px}
+.corp-brand{display:flex;align-items:center;gap:10px;min-width:0;text-decoration:none!important;color:var(--corp-ink)!important;flex-shrink:0;line-height:1.13}
+.corp-brand img{width:40px;height:40px;flex:none;display:block}
+.corp-brand strong{display:block;font-size:19px;font-weight:780;letter-spacing:-.055em}
+.corp-brand small{display:block;font-size:9px;letter-spacing:.09em;margin-top:4px;color:var(--corp-muted);font-weight:700}
+.corp-nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 17px}
+.corp-nav a,.corp-subnav a{font-size:14px;line-height:1.25;font-weight:650;min-height:38px;display:inline-flex;align-items:center;text-decoration:none;color:var(--corp-ink);padding:7px 0}
+.corp-nav a:hover,.corp-subnav a:hover,.corp-nav a[aria-current=page],.corp-subnav a[aria-current=page]{color:var(--corp-green);text-decoration:underline;text-underline-offset:5px}
+.corp-nav a.corp-quote{padding:12px 17px;border-radius:7px;color:#fff!important;background:var(--corp-green);font-weight:740;white-space:nowrap;text-decoration:none}
+.corp-nav a.corp-quote:hover{background:#07574e}
+.corp-subnav{border-bottom:1px solid var(--corp-line);background:var(--corp-tint)}
+.corp-subnav .corp-wrap{display:flex;flex-wrap:wrap;gap:3px 19px;padding-block:7px}
+.corp-subnav a{font-size:13px}
+.corporate-page a:focus-visible,.corp-header a:focus-visible,.corp-subnav a:focus-visible,.corp-footer a:focus-visible{outline:3px solid #078779;outline-offset:4px}
+.corporate-page h1,.corporate-page h2,.corporate-page h3{margin:0 0 14px;line-height:1.1;letter-spacing:-.045em;color:inherit}
+.corporate-page h1{font-size:clamp(2.6rem,5vw,4.65rem);font-weight:760}
+.corporate-page h2{font-size:clamp(1.75rem,3.2vw,2.75rem);font-weight:750}
+.corporate-page h3{font-size:1.2rem;font-weight:730;letter-spacing:-.025em}
+.corporate-page p{margin:0 0 18px;line-height:1.6}
+.corporate-page a{color:var(--corp-green)}
+.corp-kicker{font-size:.76rem!important;letter-spacing:.115em;font-weight:750;text-transform:uppercase;color:var(--corp-green);margin:0 0 12px!important}
+.corp-hero{background:var(--corp-navy);color:#f7fafb;padding:76px 0 68px;position:relative;overflow:hidden}
+.corp-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative}
+.corp-hero .corp-kicker{color:var(--corp-teal)}
+.corp-hero h1{max-width:690px;line-height:1.04;letter-spacing:-.053em;margin-bottom:24px}
+.corp-hero h1 em{font-style:normal;color:var(--corp-teal)}
+.corp-lead{font-size:clamp(1.02rem,1.75vw,1.18rem);max-width:740px}
+.corp-hero .corp-lead{color:#c2d4df;max-width:620px}
+.corp-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:25px 0 10px}
+.corp-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:12px 18px;border-radius:7px;text-decoration:none!important;background:var(--corp-green);color:white!important;font-size:15px;font-weight:730;line-height:1.25;border:1px solid var(--corp-green);text-align:center}
+.corp-button:hover{background:#07574e}
+.corp-button-secondary{background:transparent;border-color:#9db5b3;color:var(--corp-green)!important}
+.corp-button-secondary:hover{background:var(--corp-tint)}
+.corp-hero .corp-button,.corp-cta .corp-button{background:var(--corp-teal);border-color:var(--corp-teal);color:#102c2b!important}
+.corp-hero .corp-button:hover,.corp-cta .corp-button:hover{background:#a3f2dd}
+.corp-hero .corp-button-secondary{background:transparent;border-color:#607782;color:#f2f9fa!important}
+.corp-hero .corp-button-secondary:hover{background:#263e4f}
+.corp-hero-note{font-size:.84rem;color:#b5c7d2;margin:18px 0 0!important}
+.corp-blueprint{background:#192d40;border:1px solid #40586a;border-radius:18px;padding:25px 26px 22px;box-shadow:0 25px 60px #0004;max-width:550px}
+.corp-blueprint-head{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #415568;padding-bottom:16px}
+.corp-blueprint-label{color:#9db4c3;font-size:.77rem;letter-spacing:.08em;text-transform:uppercase;font-weight:650}
+.corp-blueprint-head h2{font-size:1.45rem;margin:3px 0 0;letter-spacing:-.04em}
+.corp-blueprint-light{width:12px;height:12px;background:#75e2cb;box-shadow:0 0 0 5px #75e2cb26;border-radius:50%;margin-right:5px}
+.corp-blueprint-flow{padding:18px 0}
+.corp-blueprint-step{display:flex;align-items:center;gap:14px;background:#20394a;border:1px solid #466273;border-radius:8px;padding:13px 12px}
+.corp-step-number{font-family:ui-monospace,Menlo,monospace;font-size:14px;font-weight:750;width:34px;height:34px;border-radius:7px;background:#305465;display:grid;place-items:center;color:var(--corp-teal);flex:none}
+.corp-blueprint-step strong,.corp-blueprint-step small{display:block}
+.corp-blueprint-step strong{font-size:14px;line-height:1.35}
+.corp-blueprint-step small{font-size:12px;color:#bbced9;margin-top:3px}
+.corp-flow-line{width:1px;height:17px;background:#75e2cb;margin-left:29px}
+.corp-blueprint-estimate{background:#d9f7ed;border-radius:8px;padding:14px 15px;display:flex;gap:10px;align-items:center;justify-content:space-between;color:#12362e}
+.corp-blueprint-estimate small,.corp-blueprint-estimate strong{display:block;line-height:1.3}
+.corp-blueprint-estimate small{font-size:12px;font-weight:650}
+.corp-blueprint-estimate strong{font-size:1.6rem;letter-spacing:-.045em}
+.corp-blueprint-estimate>span{font-size:11px;font-weight:700;border:1px solid #91c9b6;padding:5px 7px;border-radius:4px;white-space:nowrap}
+.corp-blueprint>p{font-size:12px;color:#c4d5df;margin:12px 0 0}
+.corp-section{padding:66px 0}
+.corp-section-tight{padding-top:24px}
+.corp-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:29px}
+.corp-section-heading h2{margin:0}
+.corp-section-heading>a{flex-shrink:0}
+.corp-tint{background:var(--corp-tint);border-block:1px solid #e4ebea}
+.corp-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.corp-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.corp-service-card,.corp-detail-card,.corp-product{background:white;border:1px solid var(--corp-line);border-radius:10px;padding:25px;display:flex;flex-direction:column;min-width:0}
+.corp-service-card h3,.corp-service-card h2,.corp-detail-card h2{margin-bottom:10px}
+.corp-service-card p,.corp-detail-card p,.corp-product p,.corp-split p{color:var(--corp-muted)}
+.corp-service-card p{font-size:.94rem}
+.corp-service-card .corp-price{font-size:1.25rem;font-weight:760;letter-spacing:-.03em;color:var(--corp-ink);margin-top:auto;margin-bottom:20px;padding-top:13px;border-top:1px solid var(--corp-line)}
+.corp-price small{display:block;font-size:.75rem;font-weight:550;letter-spacing:0;color:var(--corp-muted)}
+.corp-text-link{font-size:14px;font-weight:750;text-decoration:none;line-height:1.35}
+.corp-text-link:hover{text-decoration:underline;text-underline-offset:3px}
+.corp-service-card>[class^="corp-icon-"]{width:54px;height:48px;position:relative;margin:0 0 20px;background:#e3f4ee;border:1px solid #c2e3d7;border-radius:7px;color:var(--corp-green)}
+.corp-icon-window:before{content:"";position:absolute;inset:8px 7px;border:2px solid currentColor;border-radius:3px}
+.corp-icon-window:after{content:"";position:absolute;left:8px;right:8px;top:17px;border-top:2px solid currentColor}
+.corp-icon-window i{position:absolute;width:3px;height:3px;background:currentColor;border-radius:50%;top:12px;left:12px}
+.corp-icon-window i:nth-child(2){left:17px}.corp-icon-window i:nth-child(3){left:22px}
+.corp-icon-window b{position:absolute;left:13px;right:13px;top:23px;height:4px;background:currentColor;opacity:.8}
+.corp-icon-window em{position:absolute;left:13px;right:23px;top:31px;height:3px;background:currentColor;opacity:.5}
+.corp-icon-desktop:before{content:"";position:absolute;inset:8px 8px 15px;border:2px solid currentColor;border-radius:3px}
+.corp-icon-desktop:after{content:"";position:absolute;left:19px;right:19px;bottom:9px;border-bottom:2px solid currentColor}
+.corp-icon-desktop i{position:absolute;top:31px;left:25px;height:9px;border-left:2px solid currentColor}
+.corp-icon-desktop b{position:absolute;left:14px;right:14px;top:14px;height:3px;background:currentColor}
+.corp-icon-desktop em{position:absolute;left:14px;right:24px;top:21px;height:3px;background:currentColor;opacity:.6}
+.corp-icon-phone:before{content:"";position:absolute;inset:6px 16px;border:2px solid currentColor;border-radius:5px}
+.corp-icon-phone:after{content:"";position:absolute;bottom:11px;left:25px;width:3px;height:3px;border-radius:50%;background:currentColor}
+.corp-icon-phone i,.corp-icon-phone b,.corp-icon-phone em{position:absolute;left:21px;right:21px;top:15px;height:3px;background:currentColor}
+.corp-icon-phone b{top:21px;opacity:.65}.corp-icon-phone em{top:27px;opacity:.5}
+.corp-product{padding:26px;border-top:3px solid var(--corp-green)}
+.corp-product-lucevia{border-top-color:#497b9b}
+.corp-product-top{display:flex;flex-wrap:wrap;flex-direction:column-reverse;align-items:flex-start;gap:11px;margin-bottom:16px}
+.corp-product-mark{font-size:1.65rem;line-height:1;font-weight:800;letter-spacing:-.045em;color:var(--corp-ink)}
+.corp-status{font-size:11px;padding:5px 9px;border-radius:5px;background:#e3f1eb;color:#185c4f;font-weight:700}
+.corp-product h3{font-size:1.3rem}
+.corp-product-links{margin-top:auto;padding-top:14px;border-top:1px solid var(--corp-line);display:flex;gap:17px;align-items:center;flex-wrap:wrap;font-size:14px}
+.corp-split{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+.corp-list-panel{border:1px solid var(--corp-line);border-radius:10px;padding:10px 23px;background:white}
+.corp-list-panel>div{padding:17px 0;border-bottom:1px solid var(--corp-line)}
+.corp-list-panel>div:last-child{border:0}
+.corp-list-panel strong{font-size:1.05rem;color:var(--corp-ink)}
+.corp-list-panel p{margin:5px 0 0;font-size:.93rem}
+.corp-cta{border-radius:12px;background:var(--corp-navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:25px;padding:32px}
+.corp-cta h2{font-size:clamp(1.6rem,3vw,2.05rem);margin-bottom:8px}
+.corp-cta p{color:#c2d4df;margin:0}
+.corp-cta .corp-button{flex:none}
+.corp-page-intro{padding:64px 0 34px;background:linear-gradient(115deg,#f0f6f3,#fff)}
+.corp-page-intro h1{font-size:clamp(2.3rem,5vw,3.75rem);max-width:850px;margin-bottom:17px}
+.corp-page-intro .corp-lead{color:var(--corp-muted);max-width:830px;margin-bottom:0}
+.corp-service-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.corp-detail-card h2{font-size:1.65rem}
+.corp-detail-card p{font-size:.95rem}
+.corp-detail-card .corp-button{align-self:flex-start;margin-top:auto}
+.corp-rate-list{margin:0 0 20px;font-size:.9rem}
+.corp-rate-list>div{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--corp-line)}
+.corp-rate-list dt{font-weight:600;min-width:0}
+.corp-rate-list dd{font-weight:750;margin:0;text-align:right;white-space:nowrap;color:var(--corp-green)}
+.corp-small{font-size:.84rem!important;color:var(--corp-muted)}
+.corp-responsibility{margin-top:24px;border:1px solid var(--corp-line);border-left:4px solid var(--corp-green);border-radius:8px;background:#fff;padding:24px}
+.corp-responsibility h2{font-size:1.55rem}
+.corp-responsibility ul{margin:0;padding-left:19px;color:var(--corp-muted)}
+.corp-responsibility li{margin:7px 0}
+.corp-example h2{font-size:1.4rem}
+.corp-example-visual{height:150px;border-radius:7px;border:1px solid #c6ded8;background:#e5f3ee;margin-bottom:20px;padding:15px;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.corp-example-web>div:first-child{display:flex;gap:5px;border-bottom:1px solid #b2d2c7;padding-bottom:9px}
+.corp-example-web>div:first-child span{height:5px;width:5px;background:var(--corp-green);border-radius:50%}
+.corp-example-web>b{background:#257569;width:72%;height:15px;margin:13px 0}
+.corp-demo-cols{display:flex;gap:7px}
+.corp-demo-cols i{width:33.33%;background:#fff;border:1px solid #abccc3;height:36px;border-radius:4px}
+.corp-example-web>em{background:#4c9b8b;height:7px;width:40%;margin-top:11px}
+.corp-mini-table{display:grid;grid-template-columns:1.4fr .7fr 1fr;gap:1px;background:#bfd7cf;border:1px solid #bfd7cf;font-size:11px;color:#123c35}
+.corp-mini-table span{padding:5px;background:white;min-width:0}
+.corp-mini-table span:nth-child(-n+3){background:#1e776a;color:#fff;font-weight:700}
+.corp-mini-table span:nth-last-child(-n+3){background:#cde8de;font-weight:700}
+.corp-example-portal>div{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:15px}
+.corp-example-portal span{font-size:10px;font-weight:700;color:#12685e;background:#fff;border:1px solid #a8c9bc;padding:6px;border-radius:6px}
+.corp-example-portal>i{height:12px;background:#a3c8be;border-radius:3px;margin:4px 0}
+.corp-example-portal>i:nth-last-child(2){width:82%}.corp-example-portal>i:last-child{width:60%}
+.corp-footer{background:#102132;color:#c0d1db;padding:38px 0 22px;font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.corp-footer-grid{display:grid;grid-template-columns:1.65fr 1fr 1fr 1fr;gap:25px}
+.corp-footer-brand{font-size:17px;font-weight:780;color:#fff!important}
+.corp-footer p{color:#c0d1db;font-size:13px;margin:8px 0 10px}
+.corp-footer h2{font-size:14px;letter-spacing:0;margin:0 0 8px;color:white;font-weight:750}
+.corp-footer a{color:#cce3e5;text-decoration:none;display:block;margin:5px 0;overflow-wrap:anywhere;font-size:13px;line-height:1.4}
+.corp-footer a:hover{text-decoration:underline;color:white}
+.corp-footer-bottom{border-top:1px solid #3b5261;padding-top:15px;margin-top:25px;font-size:12px;color:#b7c9d5}
+@media(max-width:1050px){.corp-header-inner{gap:14px}.corp-nav{gap:5px 12px}.corp-nav a{font-size:13px}.corp-brand strong{font-size:17px}.corp-hero-grid{gap:35px}}
+@media(max-width:850px){.corp-header-inner{flex-direction:column;align-items:flex-start;min-height:auto;padding-block:11px;gap:8px}.corp-nav{justify-content:flex-start;width:100%;gap:3px 15px}.corp-nav a{min-height:44px}.corp-nav a.corp-quote{padding:10px 13px}.corp-hero-grid,.corp-split{grid-template-columns:1fr;gap:30px}.corp-hero{padding:46px 0}.corp-blueprint{max-width:640px}.corp-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}.corp-section{padding:45px 0}.corp-section-tight{padding-top:24px}.corp-page-intro{padding:42px 0 26px}.corp-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.corp-service-details{grid-template-columns:1fr}}
+@media(max-width:570px){.corp-wrap{width:calc(100% - 32px)}.corp-header-inner{gap:7px}.corp-brand img{width:36px;height:36px}.corp-nav{gap:0 12px}.corp-nav a{font-size:13px;min-height:44px}.corp-nav a.corp-quote{padding:9px 11px}.corp-hero{padding:38px 0}.corp-blueprint{padding:17px}.corp-blueprint-estimate{flex-wrap:wrap}.corp-grid-2,.corp-grid-3{grid-template-columns:1fr}.corp-section-heading{flex-direction:column;align-items:flex-start;gap:9px}.corp-section-heading>a{flex-shrink:1}.corp-cta{flex-direction:column;align-items:flex-start;padding:23px}.corp-actions{align-items:stretch;flex-direction:column}.corp-actions .corp-button{width:100%}.corp-product-links{gap:10px 16px}.corp-service-card,.corp-detail-card,.corp-product{padding:20px}.corp-rate-list>div{gap:9px;flex-wrap:wrap}.corp-rate-list dd{text-align:left}.corp-footer-grid{gap:22px 16px}.corp-footer-grid>div:first-child{grid-column:1/-1}.corp-footer a{font-size:13px}.corp-subnav .corp-wrap{gap:0 12px}.corp-subnav a{min-height:36px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media print{.corp-header,.corp-subnav,.corp-footer,.corp-skip{display:none!important}.corp-hero,.corp-cta{background:white;color:#121c26}.corp-hero h1 em,.corp-hero .corp-lead,.corp-hero-note,.corp-cta p{color:#121c26}.corp-section{padding:24px 0}}
+
+/* Quote page integration: retain the calculator layout, not the marketing page layout. */
+:root{--ink:#13263b;--brand:#09685e;--blue:#0c7568;--bg:#f2f5f4}.shell{min-width:0}body{background:#f2f5f4}.corp-header{padding:0}.quote-intro{background:#fff;border-bottom:1px solid #d6e0e7;padding:25px 0}.quote-intro .muted{max-width:740px}.quote-intro .shell{padding-top:0}.corp-footer{margin-bottom:75px}.corp-footer .corp-wrap{max-width:1180px}.corp-footer h2{font-size:14px}.corp-footer p{margin:8px 0}.corp-footer a{font-weight:600}.quote-handoff{margin:14px 0 0;line-height:1.5}.quote-handoff a{color:#12685c;text-decoration:underline}.corp-header a:focus-visible,.corp-footer a:focus-visible{outline:3px solid #08a496;outline-offset:3px}.quote-skip:focus{position:fixed;top:8px;left:8px;z-index:1000}.quote-skip:not(:focus){position:absolute;left:-10000px}.quote-intro h1{margin-top:0}.corp-brand img{display:block}@media print{.corp-header,.quote-intro,.corp-footer,.quote-skip{display:none!important}}
+</style>
+</head>
+<body><a class="quote-skip" href="#main-content">Skip to configurator</a><header class="corp-header"><div class="corp-wrap corp-header-inner">
+<a class="corp-brand" href="index.html" aria-label="PEIS Intelligence LLC home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJub25lIj4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBCMTMyQiIvPgogIDxjaXJjbGUgY3g9IjIwIiBjeT0iMjAiIHI9IjUiIGZpbGw9IiMwMEE4OTYiLz4KICA8Y2lyY2xlIGN4PSI0NCIgY3k9IjIwIiByPSI1IiBmaWxsPSIjMDBBODk2Ii8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iNiIgZmlsbD0iIzQ4Q0FFNCIvPgogIDxjaXJjbGUgY3g9IjIwIiBjeT0iNDgiIHI9IjUiIGZpbGw9IiM2NERGREYiLz4KICA8Y2lyY2xlIGN4PSI0NCIgY3k9IjQ4IiByPSI1IiBmaWxsPSIjNjRERkRGIi8+CiAgCiAgPGxpbmUgeDE9IjIwIiB5MT0iMjAiIHgyPSI0NCIgeTI9IjIwIiBzdHJva2U9IiMxQzI1NDEiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGxpbmUgeDE9IjIwIiB5MT0iMjAiIHgyPSIzMiIgeTI9IjM0IiBzdHJva2U9IiMwMEE4OTYiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtZGFzaGFycmF5PSIyIDIiLz4KICA8bGluZSB4MT0iNDQiIHkxPSIyMCIgeDI9IjMyIiB5Mj0iMzQiIHN0cm9rZT0iIzAwQTg5NiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8bGluZSB4MT0iMzIiIHkxPSIzNCIgeDI9IjIwIiB5Mj0iNDgiIHN0cm9rZT0iIzQ4Q0FFNCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8bGluZSB4MT0iMzIiIHkxPSIzNCIgeDI9IjQ0IiB5Mj0iNDgiIHN0cm9rZT0iIzQ4Q0FFNCIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMiIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzQiIHI9IjIuNSIgZmlsbD0iI0ZGRkZGRiIvPgo8L3N2Zz4K" width="40" height="40" alt=""><span><strong>PEIS Intelligence</strong><small>PEIS INTELLIGENCE LLC</small></span></a>
+<nav class="corp-nav" aria-label="Company navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="products.html">Products</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="project-quote.html" class="corp-quote" aria-current="page">Request a Quote</a></nav></div></header>
+<div class="quote-intro"><div class="shell"><h1>Configure your project</h1><p class="muted">Choose a service, personalize your requirements, and see an estimated development price as you go.</p></div></div>
+<main id="main-content" class="shell layout">
+<div>
+<section id="pricing"><div class="section-title"><span class="num">1</span><h2>Choose your project</h2></div><p class="muted">Select one service category and one package. Prices are introductory planning ranges in USD, not a binding quote.</p>
+<div id="categories" class="grid grid3" role="group" aria-label="Project category"></div>
+<p class="muted" style="font-size:12px;margin:8px 0 12px">Changing category clears the package, development add-ons and maintenance. Guided setup and written answers remain.</p>
+<div id="packages" class="grid" role="group" aria-label="Project package"></div></section>
+<section id="addons"><div class="section-title"><span class="num">2</span><h2>Additional features</h2></div><p class="muted">Select the additional features you need. One unit of any included feature is provided with the selected package. Select additional quantities only when you need more than the included unit. When you switch to a package that includes an already-selected feature, one paid unit is deducted.</p><div id="featureChoices" class="features"></div><div class="note">If a feature is not listed or requires unusually complex functionality, describe it in the requirements section. PEIS will review feasibility and issue a separate estimate before you approve the project.</div><label class="checkbox"><input type="checkbox" id="customFlag"><span>I may need custom work that is not priced here. Please review my additional requirements.</span></label></section>
+<section id="assistance"><div class="section-title"><span class="num">3</span><h2>Guided setup and purchasing assistance</h2></div><p class="muted">Optional one-time PEIS fees for walking you through the setup and purchase of accounts or services required for your project. PEIS does not purchase or pay for those products.</p><div id="assistChoices" class="features"></div><div class="note">Account guidance is distinct from software integration and deployment configuration. The client creates and owns all accounts and enters payment information directly with the provider. Additional time beyond the included session must be agreed before it is charged.</div></section>
+<section id="maintenance"><div class="section-title"><span class="num">4</span><h2>Optional ongoing maintenance</h2></div><div id="maintenanceChoices" class="grid" role="group" aria-label="Maintenance plan"></div><p class="muted" style="font-size:13px;margin-top:10px">Monthly PEIS maintenance is separate from the one-time estimate. Exact support scope is confirmed in writing; new features and vendor fees are excluded.</p></section>
+<section id="client"><div class="section-title"><span class="num">5</span><h2>Tell us about your business</h2></div><p class="muted">Required fields are marked with an asterisk. You can enter “Not sure” or “N/A” for descriptive requirements when appropriate. You may export a draft before all requirements are answered. Do not include passwords, API keys, payment card numbers or actual sensitive records.</p>
+<div class="grid">
+<label class="field"><span>Business / organization *</span><input id="business" autocomplete="organization"></label>
+<label class="field"><span>Primary contact and title *</span><input id="contact" autocomplete="name"></label>
+<label class="field"><span>Email *</span><input id="email" type="email" autocomplete="email"></label>
+<label class="field"><span>Phone</span><input id="phone" type="tel" autocomplete="tel"></label>
+<label class="field"><span>Project name *</span><input id="project"></label>
+<label class="field"><span>Authorized approver *</span><input id="approver"></label>
+<label class="field"><span>Desired completion date and reason *</span><input id="deadline"></label>
+<label class="field"><span>Budget range (development only) *</span><input id="budget"></label>
+<label class="field full"><span>What problem are you trying to solve? *</span><textarea id="objective" placeholder="Explain the problem, today’s process and why you need a new solution."></textarea></label>
+<label class="field full"><span>What would a successful result look like? *</span><textarea id="success" placeholder="Describe the outcomes you expect."></textarea></label>
+<label class="field full"><span>Existing websites, applications, spreadsheets, manual processes or examples *</span><textarea id="existing"></textarea></label>
+<label class="field full"><span>Users, roles, permissions and prohibited actions *</span><textarea id="roles" placeholder="For each role, describe what they can see, create, change, approve, delete or never access."></textarea></label></div>
+</section>
+<section id="design"><div class="section-title"><span class="num">6</span><h2>Design and screen requirements</h2></div><div class="grid">
+<label class="field"><span>Audience and desired style *</span><input id="audience" placeholder="Professional, friendly, simple, modern…"></label>
+<label class="field"><span>Brand colors, fonts and logo *</span><input id="branding"></label>
+<label class="field full"><span>Reference designs (links and what you like or dislike)</span><textarea id="references"></textarea></label>
+<label class="field"><span>Required devices and platforms *</span><input id="platforms" placeholder="Windows, Mac, iOS, Android, web…"></label>
+<label class="field"><span>Languages and accessibility needs *</span><input id="accessibility"></label>
+<label class="field full"><span>Content and assets you can provide *</span><textarea id="content" placeholder="Photos, service descriptions, logo, existing forms, sample records, approved policies…"></textarea></label>
+</div><h3 style="margin-top:18px">Pages and screens</h3><p class="muted">Add each required page, screen or worksheet. At least one is required for a completed intake. These answers become the starting point for your navigation and design diagram.</p><div id="screens"></div><button type="button" class="secondary small" id="addScreen">+ Add page or screen</button></section>
+<section id="requirements"><div class="section-title"><span class="num">7</span><h2>Feature and workflow requirements</h2></div><p class="muted">Give us the details for each selected feature. Every requested unit receives its own requirement card; expand each card and answer every question, or enter “N/A” or “Not sure.” Add custom features as needed; they require an individual quote.</p><div id="requiredFeatures"></div><div id="extraFeatures"></div><button type="button" class="secondary small" id="addFeature">+ Add custom feature requirement</button><h3 style="margin-top:20px">Business workflows</h3><p class="muted">Document at least one process from the initial action through its final outcome. Include decisions, approval paths, exceptions and notifications; add more workflows as needed.</p><div id="workflows"></div><button type="button" class="secondary small" id="addWorkflow">+ Add workflow</button></section>
+<section id="dependencies"><div class="section-title"><span class="num">8</span><h2>Client-paid purchases and other requirements</h2></div><p>All required products and services are purchased directly by the client. Enter vendor estimates if known, or leave them blank for review. These are never included in the PEIS development price.</p>
+<p class="muted">Confirm each listed dependency, including those already owned. Record ongoing renewal costs where applicable, or select “No additional cost.” Unknown and usage-based charges remain separate from known totals.</p><div class="table-scroll"><table class="purchase-table"><thead><tr><th>Potential purchase</th><th>Provider</th><th>Required?</th><th>Billing frequency</th><th>Vendor cost (USD)</th></tr></thead><tbody id="purchases"></tbody></table></div><button type="button" class="secondary small" id="addPurchase">+ Add another vendor purchase</button>
+<div class="grid">
+<label class="field full"><span>Required integrations and existing account providers *</span><textarea id="integrations" placeholder="Name the service, intended purpose and whether you already own an account. Do not provide credentials."></textarea></label>
+<label class="field full"><span>Data collected, stored, exported, deleted, and who has access *</span><textarea id="data" placeholder="Types of data, retention, security, backups, record ownership and permissions."></textarea></label>
+<label class="field full"><span>Does the project involve sensitive or regulated information? *</span><textarea id="sensitive" placeholder="Identify the type only (e.g., minors, medical, financial, identity or confidential information); do not provide actual sensitive information."></textarea></label>
+<label class="field full"><span>Other requirements, exclusions, deployment or support constraints *</span><textarea id="constraints"></textarea></label></div>
+<h3 style="margin-top:18px">Complex or unusual requirements</h3><p class="muted">Select any that apply. Base package estimates do not include unpriced complex work. PEIS will scope and quote these requirements separately where necessary.</p><div id="complexityOptions"></div><div class="note"><strong>Your responsibilities:</strong> purchase, own, manage and renew required third-party services; supply authorized content and accurate business information; provide authorized account access securely; identify legal and regulatory requirements and obtain appropriate professional review; review designs, scope, pricing and final deliverables. PEIS will identify anticipated dependencies and estimated costs before purchasing decisions where reasonably possible.</div>
+</section>
+<section id="review"><div class="section-title"><span class="num">9</span><h2>Review and export your request</h2></div><p>The estimate reflects selected packages, add-ons and guided setup services only. Prices are preliminary planning ranges; a complex custom portal is a separate tier. Complex workflows, regulated or sensitive data, advanced permissions and other unpriced work require a separate feasibility review and quotation. It is not a final quote or authorization to begin development. Payment terms, exact requirements, third-party expenses, applicable taxes and acceptance criteria must be confirmed in writing.</p>
+<label class="checkbox"><input type="checkbox" id="ack"><span>I understand that I am responsible for all required third-party purchases, renewals and usage fees, and this estimate is preliminary. *</span></label>
+<p id="readiness" class="status" role="status" aria-live="polite"></p><div class="actions"><button type="button" id="downloadJson">Download editable intake data</button><button type="button" class="secondary" id="downloadText">Download readable summary</button><button type="button" class="secondary" id="print">Print / save PDF</button><button type="button" class="secondary" id="import">Resume from saved intake</button><input type="file" id="importFile" accept=".json,application/json" hidden></div>
+<p class="muted" style="font-size:13px;margin-top:12px">Files are generated on your device. Nothing is automatically submitted, emailed, charged or stored online. Save the exported intake and summary privately. When the intake is ready for review, attach the files to an email you choose to send to PEIS. Do not include credentials, payment details or sensitive records.</p><p class="quote-handoff"><a href="mailto:contact@peisintel.com?subject=PEIS%20Project%20Quote">Open an email draft to contact@peisintel.com</a> — attach your exported files manually. <a href="privacy.html">Read the privacy policy</a>.</p><p id="exportStatus" class="status" role="status"></p></section>
+</div>
+<aside id="estimate"><div class="summary"><div class="eyebrow">Your estimated project price</div><div class="grand" id="total" aria-live="polite">Choose a package</div><p id="quoteNotice" class="mini">Select one package to begin.</p>
+<div class="totals"><div class="metric"><span>Development package</span><span id="packageTotal">—</span></div><div class="metric"><span>Additional features</span><span id="addTotal">$0</span></div><div class="metric"><span>Guided setup services</span><span id="assistTotal">$0</span></div><div class="metric"><span id="depositLabel">50% estimated deposit</span><span id="deposit">—</span></div><div class="metric"><span id="balanceLabel">Estimated balance</span><span id="balance">—</span></div><div class="metric"><span>Optional maintenance</span><span id="monthly">$0/mo</span></div></div>
+<hr class="sep"><h3>Selected services</h3><ul id="lineSummary"></ul><hr class="sep"><h3>Client-paid vendor costs</h3><p class="mini">Not payable to PEIS. Known estimates only.</p><div class="totals"><div class="metric"><span>One-time</span><span id="vendorOne">$0</span></div><div class="metric"><span>Monthly</span><span id="vendorMonthly">$0</span></div><div class="metric"><span>Annual</span><span id="vendorAnnual">$0</span></div></div><p id="vendorOpen" class="mini" style="margin-top:8px"></p><div class="note warn">No purchases are made by using this form. Final pricing depends on approved scope and feasibility.</div><nav class="sticky-links" aria-label="Form sections"><a href="#pricing">Project and pricing</a><a href="#assistance">Guided setup</a><a href="#client">Project details</a><a href="#design">Design and screens</a><a href="#requirements">Features and workflows</a><a href="#review">Review and export</a></nav></div></aside>
+</main><footer class="corp-footer"><div class="corp-wrap corp-footer-grid">
+<div><a class="corp-footer-brand" href="index.html">PEIS Intelligence LLC</a><p>Custom software development and product research.</p><a href="mailto:contact@peisintel.com">contact@peisintel.com</a></div>
+<div><h2>Services</h2><a href="services.html">Development services</a><a href="portfolio.html">Project examples</a><a href="project-quote.html">Request a quote</a></div>
+<div><h2>Products</h2><a href="peis-overview.html">PEIS</a><a href="lucevia.html">Lucevia</a><a href="validation.html">PEIS validation</a><a href="security.html">PEIS security</a></div>
+<div><h2>Company</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="beta-terms.html">Beta terms</a></div>
+</div><div class="corp-wrap corp-footer-bottom">&copy; 2026 PEIS Intelligence LLC. All rights reserved.</div></footer><div class="mobile-price"><div><small>Estimated PEIS charges</small><strong id="mobileTotal">Choose a package</strong></div><a href="#estimate">View estimate</a></div><pre id="printReport"></pre>
+<noscript><div class="shell note warn">JavaScript is needed to calculate and export your estimate. Open this page in a browser with JavaScript enabled.</div></noscript><script>
+'use strict';
+const cats=[{id:'website',name:'Website',desc:'Business sites, redesign and online storefronts'},{id:'desktop',name:'Desktop software',desc:'Estimators, spreadsheets and standalone tools'},{id:'private',name:'Private or mobile app',desc:'Portals, scheduling and mobile applications'}];
+const P=[
+['website','site1','Single-page website',300,400,'One responsive page; basic business information.',[]],
+['website','site2','Basic business website',500,750,'2–5 pages; basic mobile-friendly business site.',[]],
+['website','site3','Professional website',750,1250,'6–10 pages; professional layout and navigation.',[]],
+['website','site4','Website with scheduling and registration',1000,1500,'Includes basic scheduling and one registration form.',['scheduling','forms']],
+['website','site5','Website with private portal and dashboard',1500,2500,'Limited-scope single-purpose portal and basic administrative dashboard. Not a multi-workflow custom system.',['dashboard']],
+['website','site6','E-commerce website',1250,2500,'Established e-commerce platform; basic product catalog and payment setup.',['payments']],
+['website','site7','Existing website redesign',400,1000,'Refresh an existing website; price depends on current scope.',[]],
+['website','site8','Advanced custom business portal',3500,5000,'Multi-step business workflows, private portal, one registration form, basic scheduling, one admin dashboard and one email workflow. Complex scope requires individual review.',['forms','scheduling','dashboard','email']],
+['desktop','desk1','Custom calculator / estimator',350,750,'Standalone tool for agreed calculation rules.',[]],
+['desktop','desk2','Custom spreadsheet',150,500,'Business spreadsheet with formulas and organized inputs.',[]],
+['desktop','desk3','Standalone productivity application',500,1000,'Limited-scope standalone business tool.',[]],
+['desktop','desk4','Customer and record management',1000,2000,'Basic records and data management; includes a simple database.',['database']],
+['desktop','desk5','Business management and reporting',1500,3000,'Basic records and reporting; includes simple database and report generation.',['database','pdf']],
+['private','app1','Basic private web application',750,1500,'Limited-scope browser-based application.',[]],
+['private','app2','Customer or employee portal',1250,2500,'Basic account-based portal and access controls.',[]],
+['private','app3','Scheduling and appointment application',1500,2500,'Basic appointment workflow; includes scheduling integration.',['scheduling']],
+['private','app4','Basic iOS or Android application',2000,3500,'One mobile platform; agreed basic functionality.',[]],
+['private','app5','Basic cross-platform mobile application',3000,5000,'iOS and Android; agreed basic functionality.',[]],
+['private','app6','Other custom business application',null,null,'Requires feasibility review and an individual quote.',[]]
+].map(([cat,id,name,low,high,desc,included])=>({cat,id,name,low,high,desc,included}));
+const A=[
+['pages','Additional website pages',75,75,'Per additional page','website'],
+['forms','Custom online form',75,150,'Per new form','website,private'],
+['payments','Payment integration',150,300,'Per supported integration','website,private,desktop'],
+['scheduling','Scheduling integration',150,300,'Per supported integration','website,private,desktop'],
+['email','Automated email notifications',100,250,'Per feature / notification workflow','website,private,desktop'],
+['sms','SMS notification integration',150,300,'Per notification integration','website,private,desktop'],
+['dashboard','Administrative dashboard',350,750,'Per basic dashboard','website,private,desktop'],
+['database','Database integration',250,750,'Per basic database integration','website,private,desktop'],
+['pdf','PDF and document generation',150,350,'Per document feature','website,private,desktop']
+].map(([id,name,low,high,desc,allowed])=>({id,name,low,high,desc,allowed:allowed.split(',')}));
+const G=[
+['domain','Domain registration walkthrough',50,50,'One guided session, up to 45 minutes, for selecting and purchasing a domain.','1 session'],
+['hosting','Hosting setup walkthrough',75,75,'One guided session, up to 60 minutes, for choosing, purchasing and setting up a hosting account.','1 session'],
+['developer','App store developer account walkthrough',100,100,'One guided session, up to 90 minutes per platform account; vendor approval not guaranteed.','per platform'],
+['billing','Payment service account walkthrough',75,75,'One guided session, up to 60 minutes per payment provider; client enters all payment and identity details.','per account'],
+['service','Other required account walkthrough',75,75,'One guided session, up to 60 minutes per service: email, SMS, licenses, API, cloud or similar.','per account'],
+['time','Additional setup assistance',60,60,'Per hour of additional agreed assistance outside the included walkthroughs.','per hour']
+].map(([id,name,low,high,desc,unit])=>({id,name,low,high,desc,unit}));
+const M=[
+['none','No ongoing maintenance',0,['website','desktop','private']],
+['web1','Basic website maintenance',25,['website']],
+['web2','Professional website maintenance',50,['website']],
+['web3','Interactive website maintenance',75,['website']],
+['desk','Desktop application maintenance',75,['desktop']],
+['private','Private application maintenance',100,['private']],
+['mobile','Mobile application maintenance',150,['private']]
+].map(([id,name,fee,allowed])=>({id,name,fee,allowed}));
+const purchases=['Domain name','Hosting / cloud services','Apple or Google developer account','Payment processor','Business email / messaging','Software license / API','Other required purchase'];
+const baseFields=['business','contact','email','phone','project','approver','deadline','budget','objective','success','existing','roles','audience','branding','references','platforms','accessibility','content','integrations','data','sensitive','constraints'];
+const fieldLabels={business:'Business / organization',contact:'Primary contact and title',email:'Email',phone:'Phone',project:'Project name',approver:'Authorized approver',deadline:'Desired completion date',budget:'Development budget',objective:'Business problem',success:'Success criteria',existing:'Existing process and tools',roles:'Users and permissions',audience:'Audience and style',branding:'Branding',references:'Design references',platforms:'Devices and platforms',accessibility:'Languages and accessibility',content:'Client-supplied content and assets',integrations:'Integrations / account providers',data:'Data and access requirements',sensitive:'Sensitive or regulated data',constraints:'Constraints and exclusions'};
+const moduleSpecs={
+feature:[['name','Feature name'],['priority','Priority (must have / preferred / later)'],['purpose','What should this feature do?'],['role','Who uses it and what can they access?'],['inputs','Required/optional inputs and validation'],['rules','Calculations, business rules, decisions and approvals'],['flow','Step-by-step normal behavior'],['exceptions','Errors, denials, recovery and alternative paths'],['outputs','Saved data, reports, confirmations and notifications'],['acceptance','What result proves this feature works?']],
+screen:[['name','Page or screen name'],['role','Who can access it?'],['content','Information and layout required'],['actions','Buttons, forms and actions'],['navigation','Where users arrive from and go next'],['reference','Preferred appearance or reference']],
+workflow:[['name','Workflow name'],['trigger','Starting event and actor'],['inputs','Required information'],['steps','Step-by-step actions and who performs them'],['decisions','Decision points and approvals'],['exceptions','Rejected, invalid or unavailable paths and recovery'],['output','Final outcome, stored records and notifications'],['acceptance','How will we know this workflow works?']]
+};
+const CATALOG_VERSION='2026-12-introductory-v2';
+const SCHEMA='PEIS-client-intake-v2';
+const REQUIRED_BASE=['business','contact','email','project','approver','deadline','budget','objective','success','existing','roles','audience','branding','platforms','accessibility','content','integrations','data','sensitive','constraints'];
+const COMPLEXITY=[
+ ['sensitive','Children’s, medical, financial, identity, or other sensitive/regulated data'],
+ ['permissions','Advanced access controls, multiple administrative roles, or audit records'],
+ ['automation','Several interdependent automated workflows, notifications, or external integrations'],
+ ['payments','Complex commerce, custom payment flows, or fulfillment'],
+ ['migration','Data migration, legacy-system integration, or custom offline synchronization'],
+ ['reliability','Unusual security, reliability, backup, or availability requirements'],
+ ['other','Other unusual functionality or requirements that need individual review']
+];
+const $=id=>document.getElementById(id);
+let serial=0;const uid=()=>Date.now().toString(36)+'_'+(++serial);
+const initialPurchases=()=>purchases.map((name,i)=>({id:'vendor-'+i,name,provider:'',required:'',frequency:'',amount:'',fixed:true}));
+let state={category:'website',packageId:'',add:{},guide:{},maintenance:'none',custom:false,complexity:[],ack:false,form:{},auto:{},features:[],screens:[],workflows:[],purchases:initialPurchases()};
+const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2,minimumFractionDigits:Number.isInteger(n)?0:2}).format(n);
+const range=(l,h)=>l===null?'Individual quote':l===h?money(l):money(l)+'–'+money(h);
+const pkg=()=>P.find(x=>x.id===state.packageId&&x.cat===state.category);
+const included=(p,id)=>(p?.included||[]).includes(id)?1:0;
+const has=(obj,key)=>Object.prototype.hasOwnProperty.call(obj,key);
+const present=v=>typeof v==='string'&&!!v.trim();
+const qty=v=>{if(typeof v!=='number'&&typeof v!=='string')return null;const s=String(v).trim();return /^\d{1,2}$/.test(s)&&Number(s)>=1&&Number(s)<=99?Number(s):null;};
+const validAmount=v=>{if(typeof v!=='string'&&typeof v!=='number')return null;const s=String(v).trim();if(!/^\d+(?:\.\d{1,2})?$/.test(s)||Number(s)>100000000)return null;return Math.round(Number(s)*100);};
+const el=(tag,attrs={},txt='')=>{const node=document.createElement(tag);for(const [k,v] of Object.entries(attrs)){if(k==='class')node.className=v;else if(k==='type')node.type=v;else node.setAttribute(k,String(v));}if(txt)node.textContent=txt;return node;};
+const clear=node=>node.replaceChildren();
+const append=(parent,...children)=>{children.forEach(c=>parent.append(c));return parent;};
+function radioCard(container,id,name,desc,price,checked,onChange,group){
+ const lab=el('label',{class:'card'+(checked?' selected':'')});const radio=el('input',{type:'radio',name:group,value:id,'aria-label':name});radio.checked=checked;
+ radio.addEventListener('change',()=>{if(radio.checked)onChange();});const top=el('div',{class:'choice'});append(top,radio,el('strong',{},name));lab.append(top);if(price)lab.append(el('span',{class:'cost'},price));if(desc)lab.append(el('span',{class:'desc'},desc));container.append(lab);
+}
+function focusRadio(root,group,id){const elx=$(root).querySelector('input[name="'+group+'"][value="'+id+'"]');if(elx)elx.focus({preventScroll:true});}
+function drawCategories(){clear($('categories'));for(const c of cats)radioCard($('categories'),c.id,c.name,c.desc,null,state.category===c.id,()=>{if(state.category===c.id)return;state.category=c.id;state.packageId='';state.add={};state.maintenance='none';renderPricing();focusRadio('categories','category',c.id);},'category');}
+function maintenanceAllowed(m,p=pkg()){if(!m.allowed.includes(state.category))return false;if(state.category==='private'&&p){if(['app4','app5'].includes(p.id))return m.id==='none'||m.id==='mobile';if(['app1','app2','app3'].includes(p.id))return m.id==='none'||m.id==='private';}return true;}
+function changePackage(p){
+ const previous=pkg();
+ for(const a of A){if(has(state.add,a.id)&&!included(previous,a.id)&&included(p,a.id)){const q=qty(state.add[a.id]);if(q!==null){if(q<=1)delete state.add[a.id];else state.add[a.id]=String(q-1);}}}
+ state.packageId=p.id;
+ if(!M.some(m=>m.id===state.maintenance&&maintenanceAllowed(m,p)))state.maintenance='none';
+ renderPricing();focusRadio('packages','package',p.id);
+}
+function drawPackages(){clear($('packages'));for(const p of P.filter(x=>x.cat===state.category))radioCard($('packages'),p.id,p.name,p.desc,range(p.low,p.high),state.packageId===p.id,()=>changePackage(p),'package');}
+function lineItem(root,item,isGuide){
+ const inc=isGuide?0:included(pkg(),item.id);const key=isGuide?'guide':'add',selected=has(state[key],item.id),current=selected?String(state[key][item.id]):'1';
+ const box=el('div',{class:'lineitem'}),text=el('div');append(text,el('strong',{},item.name),el('div',{class:'sub'},item.desc));if(inc)text.append(el('span',{class:'included'},'1 included — select only additional units'));
+ box.append(text,el('span',{class:'price'},range(item.low,item.high)));
+ const group=el('div',{class:'choose'}),ck=el('input',{type:'checkbox','aria-label':(inc?'Select extra ':'Select ')+item.name}),num=el('input',{type:'number',min:'1',max:'99',step:'1','aria-label':'Quantity for '+item.name,'aria-describedby':'qty-hint-'+key+'-'+item.id});
+ const hint=el('span',{id:'qty-hint-'+key+'-'+item.id,class:'sub'},isGuide?(item.unit||'qty'):(inc?'extra qty':'qty'));ck.checked=selected;num.value=current;num.disabled=!selected;
+ const updateHint=()=>{const invalid=ck.checked&&qty(num.value)===null;num.setAttribute('aria-invalid',invalid?'true':'false');hint.className=invalid?'qty-error':'sub';hint.textContent=invalid?'Enter a whole number 1–99':(isGuide?(item.unit||'qty'):(inc?'extra qty':'qty'));};
+ ck.addEventListener('change',()=>{if(ck.checked){if(qty(num.value)===null)num.value='1';state[key][item.id]=num.value;}else{delete state[key][item.id];num.value='1';}num.disabled=!ck.checked;updateHint();if(!isGuide)drawAuto();update();});
+ num.addEventListener('input',()=>{if(ck.checked){state[key][item.id]=num.value;updateHint();if(!isGuide)drawAuto();update();}});
+ num.addEventListener('change',()=>{if(ck.checked){state[key][item.id]=num.value;updateHint();if(!isGuide)drawAuto();update();}});
+ append(group,ck,num,hint);box.append(group);root.append(box);updateHint();
+}
+function drawAdd(){clear($('featureChoices'));A.filter(x=>x.allowed.includes(state.category)).forEach(x=>lineItem($('featureChoices'),x,false));}
+function drawGuide(){clear($('assistChoices'));G.forEach(x=>lineItem($('assistChoices'),x,true));}
+function drawMaintenance(){clear($('maintenanceChoices'));M.filter(x=>maintenanceAllowed(x)).forEach(x=>radioCard($('maintenanceChoices'),x.id,x.name,'',money(x.fee)+'/mo',state.maintenance===x.id,()=>{state.maintenance=x.id;drawMaintenance();focusRadio('maintenanceChoices','maintenance',x.id);update();},'maintenance'));}
+function selectedFeatures(){
+ const p=pkg(),list=[];if(p)list.push({id:'package:'+p.id,name:p.name,source:'package'});
+ for(const x of A.filter(a=>a.allowed.includes(state.category))){
+  const inc=included(p,x.id),n=has(state.add,x.id)?qty(state.add[x.id]):0,total=inc+(n??0);
+  for(let i=1;i<=total;i++){const bundled=i<=inc;list.push({id:'feature:'+state.category+':'+x.id+':'+i,name:x.name+(total>1?' #'+i:'')+(bundled?' (included)':''),source:bundled?'included':'additional'});}
+ }
+ return list;
+}
+function fieldMissing(type,record){return moduleSpecs[type].filter(([k])=>!present(record?.[k])).map(([k,label])=>label);}
+function addCard(root,type,record,options={}){
+ const card=el('details',{class:'details-card'});card.open=options.open===true;const head=el('summary',{class:'details-head'});
+ const title=el('strong',{},options.title||((type==='feature'?'Feature':type==='screen'?'Page / screen':'Workflow')+' requirement'));
+ const count=el('span',{class:'completion-mini'});const refresh=()=>{const n=fieldMissing(type,record).length;count.textContent=n?n+' unanswered':'Answered';count.className='completion-mini'+(n?'':' ready');};
+ append(head,title,count);card.append(head);
+ if(options.remove){const b=el('button',{type:'button',class:'small remove'},'Remove');b.addEventListener('click',options.remove);const tools=el('div',{class:'card-tools'});tools.append(b);card.append(tools);}
+ const grid=el('div',{class:'grid'});
+ for(const [k,label] of moduleSpecs[type]){
+  const lab=el('label',{class:'field'+(k==='name'?'':' full')});lab.append(el('span',{},label+' *'));
+  const input=k==='name'?el('input',{type:'text',maxlength:'10000'}):el('textarea',{maxlength:'10000'});input.value=String(record[k]??'');input.setAttribute('aria-required','true');if(options.fixedName&&k==='name'){input.value=options.title;input.readOnly=true;}
+  else input.setAttribute('placeholder','Enter detail, “N/A” or “Not sure”');
+  input.addEventListener('input',()=>{record[k]=input.value;refresh();update();});lab.append(input);grid.append(lab);
+ }
+ card.append(grid);root.append(card);refresh();
+ return card;
+}
+function drawAuto(){const root=$('requiredFeatures');const openIds=new Set(Array.from(root.querySelectorAll('details[open]')).map(x=>x.getAttribute('data-feature-id')));clear(root);selectedFeatures().forEach((x,i)=>{const record=state.auto[x.id]||(state.auto[x.id]={});record.name=x.name;const card=addCard(root,'feature',record,{title:x.name,fixedName:true,open:i===0||openIds.has(x.id)});card.setAttribute('data-feature-id',x.id);});}
+function drawModules(type,key,rootId,openId){const root=$(rootId);const previous=new Set(Array.from(root.querySelectorAll('details[open]')).map(x=>x.getAttribute('data-module-id')));clear(root);state[key].forEach((r,i)=>{const card=addCard(root,type,r,{title:(type==='screen'?'Screen':type==='workflow'?'Workflow':'Custom feature')+' '+(i+1)+(present(r.name)?' — '+r.name:''),open:r.id===openId||previous.has(r.id)||state[key].length===1,remove:()=>{const i=state[key].findIndex(x=>x.id===r.id);if(i<0)return;if(Object.keys(r).some(k=>k!=='id'&&present(r[k]))){if(!window.confirm('Remove this requirement and its written answers?'))return;}state[key].splice(i,1);drawModules(type,key,rootId);update();}});card.setAttribute('data-module-id',r.id);});}
+function addModule(type,key,rootId){const r={id:uid()};state[key].push(r);drawModules(type,key,rootId,r.id);update();const cards=$(rootId).querySelectorAll('.details-card');cards[cards.length-1]?.querySelector('input')?.focus();}
+function drawComplexity(){const root=$('complexityOptions');clear(root);for(const [id,name] of COMPLEXITY){const lab=el('label',{class:'checkbox'}),c=el('input',{type:'checkbox','aria-label':name});c.checked=state.complexity.includes(id);c.addEventListener('change',()=>{state.complexity=c.checked?[...new Set([...state.complexity,id])]:state.complexity.filter(x=>x!==id);update();});append(lab,c,el('span',{},name));root.append(lab);}}
+const VENDOR_REQUIRED=['','Required','Not required','Already owned','Not sure'];
+const VENDOR_FREQ=['','One-time','Monthly','Annual','Usage-based','No additional cost'];
+function drawPurchases(){
+ const root=$('purchases');clear(root);
+ for(const row of state.purchases){
+  const identifier=row.fixed?row.name:'Additional purchase '+(state.purchases.indexOf(row)-purchases.length+1);
+  const tr=el('tr'),nameCell=el('td');
+  if(row.fixed)nameCell.append(el('strong',{},row.name));
+  else{const name=el('input',{type:'text','aria-label':identifier+' name',maxlength:'200',placeholder:'Purchase / service'});name.value=row.name;name.addEventListener('input',()=>{row.name=name.value;update();});nameCell.append(name);const rm=el('button',{type:'button',class:'secondary small vendor-remove'},'Remove');rm.addEventListener('click',()=>{if((present(row.name)||present(row.provider)||present(row.amount))&&!window.confirm('Remove this vendor entry?'))return;state.purchases=state.purchases.filter(x=>x.id!==row.id);drawPurchases();update();});nameCell.append(rm);}
+  tr.append(nameCell);
+  const provider=el('input',{type:'text','aria-label':identifier+' provider',maxlength:'200',placeholder:'Provider / TBD'});provider.value=row.provider||'';provider.addEventListener('input',()=>{row.provider=provider.value;update();});const td=el('td');td.append(provider);tr.append(td);
+  const rSel=el('select',{'aria-label':identifier+' required'}),fSel=el('select',{'aria-label':identifier+' frequency'}),amt=el('input',{type:'number',min:'0',max:'100000000',step:'0.01','aria-label':identifier+' estimated cost',placeholder:'TBD'}),status=el('small',{class:'vendor-status'});
+  for(const v of VENDOR_REQUIRED)rSel.append(el('option',{value:v},v||'Select…'));for(const v of VENDOR_FREQ)fSel.append(el('option',{value:v},v||'Select…'));
+  rSel.value=row.required||'';fSel.value=row.frequency||'';amt.value=row.amount??'';
+  function syncVendor(){const notNeeded=row.required==='Not required';provider.disabled=notNeeded;fSel.disabled=notNeeded;amt.disabled=notNeeded||row.frequency==='No additional cost';status.textContent=vendorResult(row).message;amt.setAttribute('aria-invalid',vendorResult(row).invalid?'true':'false');}
+  rSel.addEventListener('change',()=>{row.required=rSel.value;syncVendor();update();});fSel.addEventListener('change',()=>{row.frequency=fSel.value;syncVendor();update();});amt.addEventListener('input',()=>{row.amount=amt.value;syncVendor();update();});
+  for(const input of [rSel,fSel,amt]){const c=el('td');c.append(input);if(input===amt)c.append(status);tr.append(c);}
+  root.append(tr);syncVendor();
+ }
+}
+function vendorResult(v){
+ if(!present(v.name))return {open:true,invalid:false,message:'Enter purchase name',kind:null,cents:null};
+ if(v.required==='Not required')return {open:false,invalid:false,message:'Not required',kind:null,cents:null};
+ if(v.required!=='Required'&&v.required!=='Already owned')return {open:true,invalid:false,message:'Confirm requirement',kind:null,cents:null};
+ if(v.frequency==='No additional cost')return {open:false,invalid:false,message:'No new charge',kind:null,cents:0};
+ if(!VENDOR_FREQ.slice(1).includes(v.frequency))return {open:true,invalid:false,message:'Confirm billing frequency',kind:null,cents:null};
+ const amt=validAmount(v.amount);if(v.amount!==''&&amt===null)return {open:true,invalid:true,message:'Enter dollars and up to 2 decimal places',kind:null,cents:null};
+ if(v.frequency==='Usage-based')return {open:true,invalid:false,message:amt===null?'Variable / TBD':'Variable estimate entered; check usage basis',kind:'usage',cents:amt};
+ if(amt===null)return {open:true,invalid:false,message:'Cost TBD',kind:null,cents:null};
+ return {open:false,invalid:false,message:'Estimated',kind:{'One-time':'one','Monthly':'monthly','Annual':'annual'}[v.frequency],cents:amt};
+}
+function totalState(){
+ const p=pkg(),lines=[],addLines=[],guideLines=[],invalid=[];
+ if(p)lines.push({id:p.id,name:p.name,qty:1,unitLow:p.low,unitHigh:p.high,low:p.low,high:p.high,kind:'Package'});
+ for(const x of A.filter(a=>a.allowed.includes(state.category))){const inc=included(p,x.id);if(inc)lines.push({id:x.id,name:x.name+' (included)',qty:1,unitLow:0,unitHigh:0,low:0,high:0,kind:'Included'});}
+ function addPriced(items,source,kind,target){for(const a of items){if(!has(source,a.id))continue;const n=qty(source[a.id]);if(n===null){invalid.push(a.name);continue;}const l={id:a.id,name:a.name,qty:n,unitLow:a.low,unitHigh:a.high,low:a.low*n,high:a.high*n,kind};lines.push(l);target.push(l);}}
+ addPriced(A.filter(a=>a.allowed.includes(state.category)),state.add,'Feature',addLines);addPriced(G,state.guide,'Guided setup',guideLines);
+ const sum=ls=>ls.reduce((r,a)=>[r[0]+(a.low??0),r[1]+(a.high??0)],[0,0]);const known=sum(lines),features=sum(addLines),guide=sum(guideLines),maint=M.find(x=>x.id===state.maintenance&&maintenanceAllowed(x))?.fee||0;
+ const cents={one:0,monthly:0,annual:0},vendorIssues=[];for(const v of state.purchases){const r=vendorResult(v);if(r.kind&&r.kind!=='usage'&&r.cents!==null)cents[r.kind]+=r.cents;if(r.open)vendorIssues.push({id:v.id,name:v.name||'Unnamed purchase',reason:r.message,invalid:r.invalid});}
+ const vendor={one:cents.one/100,monthly:cents.monthly/100,annual:cents.annual/100,open:vendorIssues.length,issues:vendorIssues};
+ const unpriced=!!(state.custom||state.features.length||state.complexity.length||p?.low===null||p?.id==='site8');
+ const ready=!!p&&p.low!==null&&!invalid.length;
+ return {p,lines,known,features,guide,maint,vendor,unpriced,ready,invalid};
+}
+function missingFields(t){
+ const missing=REQUIRED_BASE.filter(k=>!present(state.form[k])).map(k=>fieldLabels[k]);
+ if(present(state.form.email)&&(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(state.form.email.trim())||!$('email').validity.valid))missing.push('Valid email address');
+ if(!t.p)missing.push('Project package');if(t.invalid.length)missing.push('Valid quantities: '+t.invalid.join(', '));if(!state.ack)missing.push('Client responsibility acknowledgment');
+ const fs=selectedFeatures().filter(x=>fieldMissing('feature',state.auto[x.id]).length);if(fs.length)missing.push('Selected feature details ('+fs.length+' incomplete)');
+ const extra=state.features.filter(r=>fieldMissing('feature',r).length);if(extra.length)missing.push('Custom feature details ('+extra.length+' incomplete)');
+ if(!state.screens.length)missing.push('At least one page, screen or worksheet');else{const u=state.screens.filter(r=>fieldMissing('screen',r).length);if(u.length)missing.push('Page/screen details ('+u.length+' incomplete)');}
+ if(!state.workflows.length)missing.push('At least one workflow');else{const u=state.workflows.filter(r=>fieldMissing('workflow',r).length);if(u.length)missing.push('Workflow details ('+u.length+' incomplete)');}
+ const unknownVendor=state.purchases.filter(v=>!present(v.required)||!present(v.name));if(unknownVendor.length)missing.push('Vendor dependency status ('+unknownVendor.length+' unanswered)');
+ if(t.vendor.issues.some(v=>v.invalid))missing.push('Correct invalid vendor cost inputs');
+ return missing;
+}
+function update(){
+ const t=totalState();$('packageTotal').textContent=t.p?range(t.p.low,t.p.high):'—';$('addTotal').textContent=range(...t.features);$('assistTotal').textContent=range(...t.guide);$('monthly').textContent=money(t.maint)+'/mo';
+ $('total').textContent=t.invalid.length?'Check quantities':!t.p?'Choose a package':t.ready?range(...t.known):'Individual quote';$('mobileTotal').textContent=$('total').textContent;
+ $('quoteNotice').textContent=t.invalid.length?'One or more quantities are invalid; total and deposit are unavailable until corrected.':!t.p?'Select one package to begin.':t.ready?(t.unpriced?'Priced portion only. Unpriced or complex scope requires individual review and quotation.':'Preliminary one-time estimate. Final scope and feasibility review required.'):'Custom package not yet priced. Known add-ons and guided setup are displayed separately.';
+ $('depositLabel').textContent=t.unpriced?'50% deposit, priced portion only':'50% estimated deposit';$('balanceLabel').textContent=t.unpriced?'Balance, priced portion only':'Estimated balance';$('deposit').textContent=t.ready?range(t.known[0]/2,t.known[1]/2):'—';$('balance').textContent=t.ready?range(t.known[0]/2,t.known[1]/2):'—';clear($('lineSummary'));
+ if(!t.lines.length)$('lineSummary').append(el('li',{},'No selections yet'));
+ for(const l of t.lines){const li=el('li');append(li,el('span',{},l.name+(l.qty>1?' × '+l.qty:'')),el('span',{},l.kind==='Included'?'Included':range(l.low,l.high)));$('lineSummary').append(li);}
+ $('vendorOne').textContent=money(t.vendor.one);$('vendorMonthly').textContent=money(t.vendor.monthly);$('vendorAnnual').textContent=money(t.vendor.annual);$('vendorOpen').textContent=t.vendor.open+' potential vendor item'+(t.vendor.open===1?'':'s')+' still to confirm or price.';
+ const missing=missingFields(t);$('readiness').textContent=missing.length?'Draft — missing: '+missing.join('; ')+'.':'Responses recorded — ready for PEIS review. Final scope, price, any unknowns and feasibility still require confirmation.';$('readiness').className='status'+(missing.length?'':' ready');
+ $('downloadJson').textContent=missing.length?'Download draft intake':'Download intake for PEIS review';
+ $('downloadText').textContent=missing.length?'Download draft summary':'Download readable summary';
+ return {t,missing};
+}
+function renderPricing(){drawCategories();drawPackages();drawAdd();drawGuide();drawMaintenance();drawAuto();drawComplexity();update();}
+function sync(){for(const k of baseFields)state.form[k]=$(k).value;state.custom=$('customFlag').checked;state.ack=$('ack').checked;}
+function activeRecords(){return selectedFeatures().map(x=>({requirementId:x.id,source:x.source,...state.auto[x.id],name:x.name}));}
+function publicIntake(){return {client:{...state.form},selectedFeatures:activeRecords(),customFeatures:state.features.map(x=>({...x})),screens:state.screens.map(x=>({...x})),workflows:state.workflows.map(x=>({...x})),purchases:state.purchases.map(x=>({...x})),complexity:state.complexity.map(id=>({id,description:COMPLEXITY.find(x=>x[0]===id)?.[1]||id})),acknowledgment:state.ack};}
+function summaryText(){
+ sync();const {t,missing}=update();let out=['PEIS INTELLIGENCE LLC','CLIENT PROJECT INTAKE AND PRELIMINARY ESTIMATE','Catalog: '+CATALOG_VERSION,'Generated: '+new Date().toLocaleString(),'',missing.length?'Status: DRAFT / incomplete — '+missing.join('; '):'Status: Responses recorded; ready for PEIS review, not approved quote.','','PRICING (USD)','Project category: '+cats.find(x=>x.id===state.category).name,'Package: '+(t.p?.name||'Not selected')];
+ for(const l of t.lines)out.push(l.kind+': '+l.name+' × '+l.qty+' — '+(l.kind==='Included'?'Included':range(l.low,l.high)));
+ if(t.invalid.length)out.push('INVALID QUANTITIES: '+t.invalid.join(', '));
+ out.push('Known additional features: '+range(...t.features),'Guided setup services: '+range(...t.guide),'PEIS one-time estimate'+(t.unpriced?' (priced portion only)':'')+': '+(t.ready?range(...t.known):'Not finalized'),'50% deposit estimate'+(t.unpriced?' (priced portion only)':'')+': '+(t.ready?range(t.known[0]/2,t.known[1]/2):'Not determined'),'Estimated balance'+(t.unpriced?' (priced portion only)':'')+': '+(t.ready?range(t.known[0]/2,t.known[1]/2):'Not determined'),'Monthly PEIS maintenance: '+money(t.maint),t.unpriced?'Unpriced or complex scope: individual review and quote required.':'No extra custom selection indicated.','Taxes, if applicable, are not included. Final scope and terms require approval.','','COMPLEXITY / INDIVIDUAL REVIEW');
+ out.push(...(state.complexity.length?state.complexity.map(id=>COMPLEXITY.find(x=>x[0]===id)[1]):['No complexity flags selected (PEIS must verify scope).']));
+ out.push('','CLIENT INFORMATION AND DESIGN');for(const k of baseFields)out.push(fieldLabels[k]+': '+(state.form[k]||'Not answered'));
+ function mod(label,type,rs){out.push('',label);if(!rs.length){out.push('None entered');return;}rs.forEach((r,i)=>{out.push((i+1)+'. '+(r.requirementId?'['+r.requirementId+'] ':'')+(r.name||'Untitled'));moduleSpecs[type].filter(([k])=>k!=='name').forEach(([k,l])=>out.push('  '+l+': '+(r[k]||'Not answered')));});}
+ mod('PAGES AND SCREENS','screen',state.screens);mod('SELECTED FEATURE REQUIREMENTS','feature',activeRecords());mod('CUSTOM FEATURE REQUIREMENTS (not priced unless separately quoted)','feature',state.features);mod('BUSINESS WORKFLOWS','workflow',state.workflows);
+ out.push('','CLIENT-PAID THIRD-PARTY PURCHASES (excluded from PEIS fees)');for(const v of state.purchases){const r=vendorResult(v);out.push((v.name||'Unnamed purchase')+': '+(v.required||'Confirm requirement')+'; '+(v.provider||'Provider TBD')+'; '+(v.frequency||'Frequency TBD')+'; '+(r.cents!==null?money(r.cents/100):r.message)+(r.kind==='usage'?' (usage-based; excluded from fixed totals)':''));}
+ out.push('Known vendor one-time: '+money(t.vendor.one),'Known vendor monthly: '+money(t.vendor.monthly),'Known vendor annual: '+money(t.vendor.annual),'Items still to confirm or price: '+t.vendor.open,'','CLIENT RESPONSIBILITIES','Client purchases, owns, manages and renews all third-party accounts and operating expenses. Guided setup fees cover PEIS assistance only. Provide authorized content and secure delegated access; identify applicable regulatory requirements; approve scope, design and delivery. No purchases, charges, external submission or project authorization were made through this form.','Acknowledgment: '+(state.ack?'Client checked acknowledgment':'Not acknowledged'),'','Next step: PEIS reviews feasibility and prepares final scope, design/workflow diagrams, estimate and service agreement.');
+ return out.join('\n');
+}
+function fileBase(){const {missing}=update();return 'PEIS_Intake_'+(String(state.form.project||'Project').replace(/[^A-Za-z0-9_-]/g,'_').slice(0,50)||'Project')+(missing.length?'_DRAFT':'_REVIEW');}
+function download(data,name,type){const b=new Blob([data],{type});const url=URL.createObjectURL(b);const a=el('a',{href:url,download:name});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$('exportStatus').textContent='Download requested. Check your downloads and send the file to your PEIS contact when ready.';}
+function exportData(){
+ sync();const {t,missing}=update();return {schema:SCHEMA,catalogVersion:CATALOG_VERSION,created:new Date().toISOString(),status:missing.length?'DRAFT':'READY_FOR_PEIS_REVIEW',intake:publicIntake(),estimate:{currency:'USD',selectedLines:t.lines,knownOneTimeRange:t.ready?t.known:null,knownPricedComponents:t.known,packagePriced:t.p?.low!=null,priceRangeAvailable:t.ready,unpriced:t.unpriced,depositRate:.5,estimatedDepositRange:t.ready?t.known.map(n=>n/2):null,estimatedBalanceRange:t.ready?t.known.map(n=>n/2):null,monthlyMaintenance:t.maint,clientPaidVendorEstimates:t.vendor,invalidQuantities:t.invalid,missingIntakeFields:missing},state:JSON.parse(JSON.stringify(state)),readableSummary:summaryText()};
+}
+function cleanMap(v,keys){if(v==null)v={};if(typeof v!=='object'||Array.isArray(v))throw Error('Intake contains an invalid response object.');const out={};for(const k of keys){if(!has(v,k))out[k]='';else{if(typeof v[k]!=='string')throw Error('Intake response must be text: '+k);out[k]=v[k];}}return out;}
+function cleanModules(v,type){if(v==null)return [];if(!Array.isArray(v))throw Error('Intake '+type+' requirements must be a list.');return v.map(x=>({id:uid(),...cleanMap(x,moduleSpecs[type].map(([k])=>k))}));}
+function cleanQuantities(v,allowed,legacy=false){if(v==null)return {};if(typeof v!=='object'||Array.isArray(v))throw Error('Invalid quantity selections.');const obj={};for(const [id,value] of Object.entries(v)){if(!allowed.includes(id))throw Error('Unknown or inappropriate pricing option: '+id);if(legacy&&(value===0||value==='0'))continue;if(typeof value!=='string'&&typeof value!=='number')throw Error('Invalid quantity for '+id);obj[id]=String(value);}return obj;}
+function importState(data){
+ if(!['PEIS-client-intake-v1',SCHEMA].includes(data?.schema)||!data.state||typeof data.state!=='object'||Array.isArray(data.state))throw Error('This is not a compatible PEIS intake file.');
+ const v=data.state,legacy=data.schema==='PEIS-client-intake-v1';if(!cats.some(x=>x.id===v.category))throw Error('Unknown project category.');const category=v.category;
+ if(v.packageId&& !P.some(x=>x.id===v.packageId&&x.cat===category))throw Error('Package is not valid for this project category.');const packageId=v.packageId||'';
+ const add=cleanQuantities(v.add,A.filter(x=>x.allowed.includes(category)).map(x=>x.id),legacy),guide=cleanQuantities(v.guide,G.map(x=>x.id),legacy);
+ if(!M.some(x=>x.id===v.maintenance&&x.allowed.includes(category)))throw Error('Unknown maintenance option.');
+ let maintenance=v.maintenance;if(category==='private'&&packageId&&v.maintenance!=='none'){const mobile=['app4','app5'].includes(packageId),privateWeb=['app1','app2','app3'].includes(packageId);if((mobile&&maintenance!=='mobile')||(privateWeb&&maintenance!=='private')){if(legacy)maintenance='none';else throw Error('Maintenance option does not match package.');}}
+ const auto={};if(v.auto!=null&&(typeof v.auto!=='object'||Array.isArray(v.auto)))throw Error('Invalid selected feature records.');
+ for(const [k,val] of Object.entries(v.auto||{})){let id=k;if(legacy&&/^(add|included):/.test(k)){const aid=k.split(':')[1],feature=A.find(a=>a.id===aid);if(!feature)throw Error('Unknown legacy feature: '+k);const cat=feature.allowed.includes(category)?category:feature.allowed[0];id='feature:'+cat+':'+aid+':1';}const isPackage=P.some(p=>'package:'+p.id===id),match=id.match(/^feature:([^:]+):([^:]+):(\d+)$/),isFeature=match&&cats.some(c=>c.id===match[1])&&A.some(a=>a.id===match[2]&&a.allowed.includes(match[1]))&&Number(match[3])>=1&&Number(match[3])<=100;if(!isPackage&&!isFeature)throw Error('Unknown feature record: '+k);if(!has(auto,id)||k.startsWith('included:'))auto[id]=cleanMap(val,moduleSpecs.feature.map(([key])=>key));}
+ let vendorRows=initialPurchases();if(v.purchases!=null&&!Array.isArray(v.purchases))throw Error('Invalid purchase records.');
+ if(legacy){vendorRows=vendorRows.map(row=>{const r=(v.purchases||[]).find(x=>x&&x.name===row.name);return {...row,...cleanMap(r,['provider','required','frequency','amount'])};});}
+ else if(Array.isArray(v.purchases)){const found=new Set();vendorRows=v.purchases.map(r=>{if(!r||typeof r!=='object')throw Error('Invalid vendor record.');const x=cleanMap(r,['name','provider','required','frequency','amount']);if(r.fixed===true){if(!purchases.includes(x.name)||found.has(x.name))throw Error('Invalid or duplicate standard vendor row.');found.add(x.name);return {id:'vendor-'+purchases.indexOf(x.name),fixed:true,...x};}return {id:uid(),fixed:false,...x};});for(const name of purchases)if(!found.has(name))throw Error('Missing standard vendor row: '+name);}
+ for(const r of vendorRows)if(!VENDOR_REQUIRED.includes(r.required)||!VENDOR_FREQ.includes(r.frequency))throw Error('Unrecognized vendor requirement or frequency.');
+ const complexity=legacy?[]:v.complexity;if(!Array.isArray(complexity)||complexity.some(id=>!COMPLEXITY.some(x=>x[0]===id)))throw Error('Unknown complexity flag.');
+ const next={category,packageId,add,guide,maintenance,custom:v.custom===true,complexity:[...new Set(complexity)],ack:v.ack===true,form:cleanMap(v.form,baseFields),auto,features:cleanModules(v.features,'feature'),screens:cleanModules(v.screens,'screen'),workflows:cleanModules(v.workflows,'workflow'),purchases:vendorRows};
+ state=next;for(const k of baseFields)$(k).value=state.form[k];$('customFlag').checked=state.custom;$('ack').checked=state.ack;renderPricing();drawModules('feature','features','extraFeatures');drawModules('screen','screens','screens');drawModules('workflow','workflows','workflows');drawPurchases();update();
+}
+for(const k of baseFields){const input=$(k);input.setAttribute('maxlength','10000');if(REQUIRED_BASE.includes(k))input.setAttribute('aria-required','true');input.addEventListener('input',()=>{state.form[k]=input.value;update();});}
+$('customFlag').addEventListener('change',()=>{state.custom=$('customFlag').checked;update();});$('ack').addEventListener('change',()=>{state.ack=$('ack').checked;update();});
+$('addFeature').addEventListener('click',()=>addModule('feature','features','extraFeatures'));$('addScreen').addEventListener('click',()=>addModule('screen','screens','screens'));$('addWorkflow').addEventListener('click',()=>addModule('workflow','workflows','workflows'));
+$('addPurchase').addEventListener('click',()=>{state.purchases.push({id:uid(),name:'',provider:'',required:'',frequency:'',amount:'',fixed:false});drawPurchases();update();});
+$('downloadJson').addEventListener('click',()=>{const data=exportData();download(JSON.stringify(data,null,2),fileBase()+'.json','application/json');});$('downloadText').addEventListener('click',()=>download(summaryText(),fileBase()+'.txt','text/plain;charset=utf-8'));
+function refreshPrint(){$('printReport').textContent=summaryText();}
+$('print').addEventListener('click',()=>{refreshPrint();window.print();});window.addEventListener('beforeprint',refreshPrint);
+$('import').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',async()=>{try{const f=$('importFile').files[0];if(!f)return;if(f.size>25*1024*1024)throw Error('Intake file exceeds 25 MB. Contact PEIS instead of discarding any answers.');importState(JSON.parse(await f.text()));$('exportStatus').textContent='Saved intake resumed.';}catch(e){$('exportStatus').textContent='Unable to resume: '+e.message;}finally{$('importFile').value='';}});
+renderPricing();drawModules('screen','screens','screens');drawModules('workflow','workflows','workflows');drawPurchases();update();
+</script></body></html>
