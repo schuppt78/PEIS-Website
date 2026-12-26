@@ -101,3 +101,15 @@ def test_owner_selected_product_portfolio():
         assert label in products
     assert "not advertised as generally available production software" in products
     assert "Explore all seven products" in (ROOT/"index.html").read_text(encoding="utf-8")
+
+
+def test_corporate_home_and_service_categories():
+    home=(ROOT/"index.html").read_text(encoding="utf-8")
+    services=(ROOT/"services.html").read_text(encoding="utf-8")
+    about=(ROOT/"about.html").read_text(encoding="utf-8")
+    assert "Our mission" in home and "Our vision" in home
+    assert 'id="mission"' in about and 'id="vision"' in about
+    assert "$500–$750" not in home and 'corp-price' not in home
+    for label in ["Website Development","Desktop Applications","Private Mobile Apps"]:
+        assert label in services
+    assert 'aria-label="Service categories"' in services

@@ -32,3 +32,6 @@ Download/extract the branch ZIP or check out the review branch. From the extract
 
 ## Owner-selected product portfolio
 PEIS, Lucevia, AI Agent Assurance (AIAA), Palinode, Coventrail, AI Construction Inspection Agent, and Healthcare Provider Platform are listed with bounded descriptions and readiness status. PEIS/Lucevia retain their existing detail pages. The other five are informational cards, not offers of released products. No other product or project names were added.
+
+## Corporate front page and service navigation
+The homepage introduces the company and links to the separate Services and Products sections rather than presenting detailed prices. Services groups Website Development, Desktop Applications, and Private Mobile Apps. Existing private browser/web app packages remain available inside that third category. The product selection and calculator prices are unchanged. Candidate company mission and vision statements are included for owner review.
