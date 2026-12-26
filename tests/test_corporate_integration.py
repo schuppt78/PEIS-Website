@@ -89,3 +89,15 @@ def test_legacy_anchor_compatibility():
         assert f'id="{anchor}"' in original
         assert f'"#{anchor}"' in bridge
     assert 'src="js/corporate.js"' in (ROOT/"index.html").read_text(encoding="utf-8")
+
+
+def test_owner_selected_product_portfolio():
+    products=(ROOT/"products.html").read_text(encoding="utf-8")
+    expected={"peis","lucevia","aiaa","palinode","coventrail","inspection","healthcare"}
+    ids=set(re.findall(r'<article id="([^"]+)" class="corp-product(?: [^"]*)?">', products))
+    assert ids==expected, ids
+    assert products.count('class="corp-status"')==7
+    for label in ["Technical qualification","Prototype testing","Development &amp; verification","Research &amp; planning","Early-stage development"]:
+        assert label in products
+    assert "not advertised as generally available production software" in products
+    assert "Explore all seven products" in (ROOT/"index.html").read_text(encoding="utf-8")

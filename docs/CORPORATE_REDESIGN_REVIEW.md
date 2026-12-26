@@ -29,3 +29,6 @@ Download/extract the branch ZIP or check out the review branch. From the extract
 5. Configure an example website, desktop project and private app. Check estimate and vendor costs. Export and resume an intake. Confirm no automatic submission or charge.
 6. Review terms/privacy, mobile layouts and the PEIS/Lucevia navigation. Approve or request changes.
 7. After approval only, confirm production hosting settings, attempt a staged browser acceptance pass, merge the review branch and verify the live URL. Do not rely on a draft PR as proof of live release.
+
+## Owner-selected product portfolio
+PEIS, Lucevia, AI Agent Assurance (AIAA), Palinode, Coventrail, AI Construction Inspection Agent, and Healthcare Provider Platform are listed with bounded descriptions and readiness status. PEIS/Lucevia retain their existing detail pages. The other five are informational cards, not offers of released products. No other product or project names were added.
