@@ -35,3 +35,6 @@ PEIS, Lucevia, AI Agent Assurance (AIAA), Palinode, Coventrail, AI Construction 
 
 ## Corporate front page and service navigation
 The homepage introduces the company and links to the separate Services and Products sections rather than presenting detailed prices. Services groups Website Development, Desktop Applications, and Private Mobile Apps. Existing private browser/web app packages remain available inside that third category. The product selection and calculator prices are unchanged. Candidate company mission and vision statements are included for owner review.
+
+## Owner-selected Design B — Enterprise Intelligence
+The owner selected Design B. The home hero now uses the approved navy/teal ring and focus panel, with the same corporate navigation and mission/vision. Corporate pages and the local quote tool use the same dark design system. Lucevia detail pages are styled to match; PEIS technical and legal document interiors retain their readable existing contrast and diagrams, using the shared dark navigation/footer. Print styles remain light. The calculator JavaScript, prices, CSP, data-handoff rules, beta submission logic and legacy page routes are unchanged. Production approval remains explicitly pending.

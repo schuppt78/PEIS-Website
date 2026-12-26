@@ -156,3 +156,46 @@
 @media(max-width:570px){.corp-wrap{width:calc(100% - 32px)}.corp-header-inner{gap:7px}.corp-brand img{width:36px;height:36px}.corp-nav{gap:0 12px}.corp-nav a{font-size:13px;min-height:44px}.corp-nav a.corp-quote{padding:9px 11px}.corp-hero{padding:38px 0}.corp-blueprint{padding:17px}.corp-blueprint-estimate{flex-wrap:wrap}.corp-grid-2,.corp-grid-3{grid-template-columns:1fr}.corp-section-heading{flex-direction:column;align-items:flex-start;gap:9px}.corp-section-heading>a{flex-shrink:1}.corp-cta{flex-direction:column;align-items:flex-start;padding:23px}.corp-actions{align-items:stretch;flex-direction:column}.corp-actions .corp-button{width:100%}.corp-product-links{gap:10px 16px}.corp-service-card,.corp-detail-card,.corp-product{padding:20px}.corp-rate-list>div{gap:9px;flex-wrap:wrap}.corp-rate-list dd{text-align:left}.corp-footer-grid{gap:22px 16px}.corp-footer-grid>div:first-child{grid-column:1/-1}.corp-footer a{font-size:13px}.corp-subnav .corp-wrap{gap:0 12px}.corp-subnav a{min-height:36px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 @media print{.corp-header,.corp-subnav,.corp-footer,.corp-skip{display:none!important}.corp-hero,.corp-cta{background:white;color:#121c26}.corp-hero h1 em,.corp-hero .corp-lead,.corp-hero-note,.corp-cta p{color:#121c26}.corp-section{padding:24px 0}}
+
+/* Enterprise Intelligence — owner-selected design B. */
+:root{--corp-ink:#eef4f8;--corp-muted:#b3c6d5;--corp-green:#79dfcc;--corp-teal:#79dfcc;--corp-line:#354b61;--corp-tint:#142840;--corp-white:#eef4f8;--corp-navy:#101e31;--corp-panel:#162b40;--corp-on-accent:#0b2b2a}
+.corporate-page{background:var(--corp-navy);color:var(--corp-ink)}
+.corp-header{background:var(--corp-navy);border-color:var(--corp-line);color:var(--corp-ink)}
+.corp-brand small{color:var(--corp-muted)}
+.corp-nav a,.corp-subnav a,.lv-site .corp-nav a,.lv-site .corp-subnav a{color:var(--corp-ink)}
+.corp-nav a:hover,.corp-subnav a:hover,.corp-nav a[aria-current=page],.corp-subnav a[aria-current=page],.lv-site .corp-nav a:hover,.lv-site .corp-nav a[aria-current=page]{color:var(--corp-teal)}
+.corp-nav a.corp-quote,.corp-button,.corp-hero .corp-button,.corp-cta .corp-button{color:var(--corp-on-accent)!important;background:var(--corp-teal);border-color:var(--corp-teal);border-radius:5px}
+.corp-nav a.corp-quote:hover,.corp-button:hover,.corp-hero .corp-button:hover,.corp-cta .corp-button:hover{background:#a3f2dd}
+.corp-button-secondary,.corp-hero .corp-button-secondary{background:transparent;color:var(--corp-ink)!important;border-color:#607782}
+.corp-button-secondary:hover,.corp-hero .corp-button-secondary:hover{background:#263e4f}
+.corp-subnav{background:#142840;border-color:var(--corp-line)}
+.corp-header a:focus-visible,.corp-subnav a:focus-visible,.corp-footer a:focus-visible,.corporate-page a:focus-visible{outline-color:#79dfcc}
+.corp-hero{background:radial-gradient(ellipse at 79% 26%,#25475d 0,transparent 46%),#101e31;padding:0;border-bottom:1px solid #3c5266}
+.corp-hero-grid{grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);padding:73px 0 54px;gap:40px}
+.corp-hero h1{font-size:clamp(2.55rem,4.85vw,4.65rem);letter-spacing:-.065em;line-height:1.035}
+.corp-hero .corp-lead{color:var(--corp-muted)}
+.b-pane{min-height:325px;position:relative;display:grid;place-items:center;overflow:hidden}
+.b-ring{position:absolute;width:310px;height:310px;border:1px solid #549d9d80;border-radius:50%;box-shadow:0 0 0 25px #4f959210,0 0 0 53px #4f959211,0 0 0 72px #4f95920e}
+.b-ring:after{content:"";position:absolute;width:65%;height:65%;border-radius:50%;border:1px solid #66dbc85c;inset:17.5%}
+.b-panel{position:relative;z-index:1;width:min(370px,90%);border:1px solid #4a718480;background:#142c41ee;border-radius:13px;padding:26px;box-shadow:0 20px 40px #00122280}
+.b-panel strong,.b-panel span{display:block}
+.b-panel strong{margin:12px 0 4px;font-size:20px;letter-spacing:-.035em}
+.b-panel span{font-size:14px;color:#bed0df}
+.b-panel hr{border:0;border-top:1px solid #456275;margin:20px 0}
+.b-strip{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;padding:20px 0;border-top:1px solid #3b5569;color:#abc9d5;font-size:14px;font-weight:700}
+.corp-tint{background:var(--corp-tint);border-color:var(--corp-line)}
+.corp-service-card,.corp-detail-card,.corp-product,.corp-list-panel,.corp-responsibility{background:var(--corp-panel);border-color:var(--corp-line);border-radius:6px}
+.corp-product{border-top-color:var(--corp-green)}.corp-product-lucevia{border-top-color:#8bb8d7}
+.corp-service-card .corp-price,.corp-list-panel strong,.corp-product-mark{color:var(--corp-ink)}
+.corp-service-card>[class^="corp-icon-"]{background:#213e4b;border-color:#426e72;color:var(--corp-teal)}
+.corp-status{background:#24483e;color:#a8f0dc;font-size:13px}
+.corp-page-intro{background:radial-gradient(ellipse at 80% 25%,#25475d 0,transparent 50%),#101e31;border-bottom:1px solid var(--corp-line)}
+.corp-cta{background:#142840;border:1px solid #3c5366;color:var(--corp-ink);border-radius:6px}
+.corp-footer{background:#142840;border-top:1px solid var(--corp-line)}
+.corp-footer a,.lv-site .corp-footer a{color:#cce3e5}
+.corp-section .corp-text-link{margin-top:auto}
+.corporate-page main a:not(.corp-button){text-underline-offset:4px}
+.corp-example-visual{border-color:#466a75}
+@media(max-width:850px){.corp-hero-grid{grid-template-columns:1fr;padding:45px 0 28px;gap:26px}.b-pane{min-height:290px}}
+@media(max-width:570px){.b-pane{min-height:265px}.b-panel{padding:21px}.b-ring{width:220px;height:220px}.b-strip{justify-content:flex-start}.corp-hero-grid{gap:25px}.corp-hero h1{overflow-wrap:normal;font-size:clamp(2.35rem,9vw,3.25rem)}}
+@media print{.corporate-page{background:white;color:#111}.corp-page-intro,.corp-tint,.corp-service-card,.corp-detail-card,.corp-product,.corp-list-panel,.corp-responsibility,.corp-cta,.corp-hero,.b-panel{background:white;color:#111;border-color:#aaa;box-shadow:none}.corporate-page p,.corporate-page a,.corp-hero .corp-lead,.corp-hero h1 em,.corp-kicker,.corp-rate-list dd,.corp-product-mark,.corp-list-panel strong,.b-panel span,.b-strip,.corp-small,.corp-status{color:#111!important}.b-ring{display:none}.corp-hero-grid{padding:20px 0}.corp-hero .corp-button,.corp-button{color:#111!important;background:white;border-color:#aaa}}

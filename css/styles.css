@@ -6,7 +6,7 @@
 
 :root {
   /* Core Palette */
-  --color-brand-dark: #0B132B;
+  --color-brand-dark: #101E31;
   --color-brand-primary: #1C2541;
   --color-brand-steel: #3A506B;
   --color-brand-cyan: #00A896;
@@ -19,8 +19,8 @@
   --bg-surface: #FFFFFF;
   --bg-surface-subtle: #F1F5F9;
   --bg-surface-elevated: #FFFFFF;
-  --bg-surface-dark: #0B132B;
-  --bg-surface-card-dark: #16203B;
+  --bg-surface-dark: #101E31;
+  --bg-surface-card-dark: #162B40;
 
   /* Borders & Dividers */
   --border-subtle: #E2E8F0;

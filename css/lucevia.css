@@ -76,3 +76,21 @@
 @media(max-width:520px){.lv-wrap{width:calc(100% - 32px)}.lv-header .lv-wrap{padding-block:15px;gap:12px}.lv-nav{font-size:13px;gap:4px 16px}.lv-nav .lv-button{padding:8px 12px;font-size:13px;min-height:44px}.lv-grid{grid-template-columns:1fr}.lv-lead{font-size:18px}.lv-proof,.lv-card,.lv-band,.lv-mailbox{padding:22px}.lv-actions{flex-direction:column;align-items:stretch}.lv-metrics strong{font-size:24px}.lv-home-promo{padding:18px 16px}}
 @media(prefers-reduced-motion:reduce){.lv-site *{scroll-behavior:auto!important}}
 @media print{.lv-nav,.lv-skip,.lv-actions{display:none}.lv-site,.lv-section-white{background:white}.lv-hero,.lv-section{padding:20px 0}.lv-proof,.lv-footer{background:white;color:#17243b;box-shadow:none}.lv-proof h2,.lv-proof .lv-note,.lv-proof .lv-kicker,.lv-proof-row span{color:#17243b}.lv-card{break-inside:avoid}}
+
+/* Design B product-detail skin. */
+.lv-site{background:#101e31;color:#eef4f8}.lv-site a{color:#79dfcc}
+.lv-site h1,.lv-site h2,.lv-site h3,.lv-metrics strong{color:#eef4f8}
+.lv-lead,.lv-note,.lv-card p,.lv-faq details p,.lv-metrics span{color:#b3c6d5}
+.lv-kicker,.lv-step{color:#79dfcc}
+.lv-hero{background:radial-gradient(ellipse at 79% 26%,#25475d 0,transparent 46%),#101e31}
+.lv-section,.lv-faq details,.lv-proof-row{border-color:#354b61}
+.lv-section-white{background:#142840}
+.lv-card,.lv-mailbox,.lv-band{background:#162b40;border-color:#354b61}
+.lv-flow li{background:#203a4e;color:#d5ebf0;border-color:#456275}
+.lv-faq summary{color:#eef4f8}
+.lv-site .lv-button{color:#0b2b2a;background:#79dfcc;border-color:#79dfcc}
+.lv-site .lv-button:hover{background:#a3f2dd;border-color:#a3f2dd}
+.lv-site .lv-button-secondary{background:transparent;color:#eef4f8;border-color:#607782}
+.lv-site .lv-button-secondary:hover{background:#203a4e;border-color:#79dfcc}
+.lv-site .lv-skip{background:#79dfcc;color:#0b2b2a}
+@media print{.lv-site,.lv-section-white,.lv-card,.lv-mailbox,.lv-band,.lv-hero,.lv-proof{color:#111;background:white}.lv-site h1,.lv-site h2,.lv-site h3,.lv-site p,.lv-site a,.lv-site summary{color:#111!important}}
