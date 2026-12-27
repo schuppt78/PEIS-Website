@@ -32,7 +32,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-KQws1SIQJOj4iOIeJDQt/NlbweFsmMtjFpmG7FhckVs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none';"
+          "value": "default-src 'self'; script-src 'self' 'sha256-QXNuOLvyZf8hhlnNpfU8gi4xSBPch9C6bK8C0oEUF/4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none';"
         }
       ]
     }

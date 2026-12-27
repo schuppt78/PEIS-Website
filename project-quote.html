@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-KQws1SIQJOj4iOIeJDQt/NlbweFsmMtjFpmG7FhckVs='; style-src 'unsafe-inline'; connect-src https://formsubmit.co; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-QXNuOLvyZf8hhlnNpfU8gi4xSBPch9C6bK8C0oEUF/4='; style-src 'unsafe-inline'; connect-src https://formsubmit.co; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Request a Project Quote | PEIS Intelligence LLC</title><meta name="description" content="Configure your website, desktop or private application project and view preliminary pricing. Export the intake for review."><link rel="canonical" href="https://peisintel.com/project-quote.html">
 <style>
 :root{--ink:#172d40;--muted:#586b79;--brand:#254963;--blue:#416f8c;--line:#d6e0e7;--panel:#fff;--bg:#f3f6f8;--accent:#eef4f7;--good:#226044;--warn:#8b5019;--radius:13px}
@@ -567,8 +567,8 @@ function importState(data){
 
 // Public FormSubmit routing address (not a secret credential). Keep disabled until
 // the owner authorizes the processor and an actual delivered email is verified.
-const QUOTE_SUBMISSION_ENABLED=false;
-const QUOTE_ROUTE='https://formsubmit.co/ajax/ROUTE_ALIAS_PLACEHOLDER';
+const QUOTE_SUBMISSION_ENABLED=true;
+const QUOTE_ROUTE='https://formsubmit.co/ajax/010828b62722802a186700de365d96f7';
 const QUOTE_PAYLOAD_LIMIT=80*1024;
 let inquirySending=false,lastInquiryAttempt='',lastInquiryRef='',lastAcceptedInquiry='';
 function inquiryFingerprint(){return JSON.stringify({category:state.category,packageId:state.packageId,add:state.add,guide:state.guide,maintenance:state.maintenance,custom:state.custom,intake:publicIntake()});}

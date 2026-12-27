@@ -49,11 +49,14 @@ def test_calculator_script_identity_and_privacy():
     body = re.search(r"<script>(.*?)</script>",content,re.S).group(1)
     # This exact candidate is the regression-tested configurator;
     # update the digest only when a changed calculator is verified.
-    assert hashlib.sha256(body.encode()).hexdigest()=="290c2cd5221024e8f888e21e24342dfcd95bc1e16c98cb63169986ec585c915b"
+    assert hashlib.sha256(body.encode()).hexdigest()=="41736e38bbf265ff218659cda5f53c822e314813dc87d0ba6caf02d2811417fe"
     for forbidden in ("XMLHttpRequest", "localStorage", "sessionStorage", "sendBeacon"):
         assert forbidden not in body
     assert "connect-src https://formsubmit.co;" in content and "form-action 'none'" in content
     assert body.count("fetch(")==1 and "await fetch(QUOTE_ROUTE," in body
+    assert "const QUOTE_SUBMISSION_ENABLED=true;" in body
+    assert re.search(r"const QUOTE_ROUTE='https://formsubmit\.co/ajax/[A-Za-z0-9_-]+';",body)
+    assert "ROUTE_ALIAS_PLACEHOLDER" not in body
     assert "if(!QUOTE_SUBMISSION_ENABLED)" in body
     assert "if(!$('sendConsent').checked)" in body
     assert "credentials:'omit'" in body

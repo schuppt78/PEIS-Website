@@ -27,7 +27,7 @@ const map=new Map(ids.map(id=>[id,new Elem('div')])),doc={getElementById:id=>map
 let calls=[],nextResponse;
 const ctx={crypto:require('crypto').webcrypto,AbortController,fetch:async(url,options)=>{calls.push({url,options});if(!nextResponse)throw Error('Unplanned submission in test');return nextResponse();},document:doc,console,Intl,Date,URL:{createObjectURL(b){lastBlob=b;return 'blob:mock'},revokeObjectURL(){}},Blob,window:{print(){printCount++},confirm(){return confirmAnswer},addEventListener(k,f){(events[k]??=[]).push(f)}},setTimeout(){},clearTimeout,assert:{equal,deepEqual:equal,ok,throws},record:(name,count)=>results.push({name,cases:count}),downloads};
 vm.createContext(ctx);
-const script=src.match(/<script>([\s\S]*?)<\/script>/)[1];vm.runInContext(script.replace('const QUOTE_SUBMISSION_ENABLED=false;','const QUOTE_SUBMISSION_ENABLED=true;'),ctx,{filename:'configurator.js'});
+const script=src.match(/<script>([\s\S]*?)<\/script>/)[1];vm.runInContext(script,ctx,{filename:'configurator.js'});
 vm.runInContext(`
 const eq=(a,b,m)=>assert.deepEqual(JSON.parse(JSON.stringify(a)),JSON.parse(JSON.stringify(b)),m);
 const testEqual=(id,expected)=>assert.equal($(id).textContent,expected,id);
@@ -172,7 +172,7 @@ record('Full form input handlers for website, spreadsheet and mobile app; vendor
  const status=()=>map.get('inquiryStatus').textContent;
  const setField=(k,v)=>{map.get(k).value=v;map.get(k).emit('input')};
  const checkField=(k,v)=>{map.get(k).checked=v;map.get(k).emit('change')};
- const accepted=()=>({ok:true,json:async()=>({success:'true',message:'Form submitted successfully!'})});
+ const accepted=()=>({ok:true,json:async()=>({success:'true',message:'The form was submitted successfully.'})});
  const recent=()=>JSON.parse(calls[calls.length-1].options.body);
  vm.runInContext('reset()',ctx);checkField('sendConsent',false);
  equal(calls.length,0,'No network send during UI or export/import tests');
@@ -188,7 +188,7 @@ record('Full form input handlers for website, spreadsheet and mobile app; vendor
  nextResponse=()=>({ok:true,json:async()=>({success:'false',message:'This form needs Activation.'})});
  await clickSend();equal(calls.length,1);ok(status().includes('could not confirm'));equal(recent().package,'Not selected — recommend during consultation');equal(recent().email,'qa@example.test');ok(recent().project_intake.includes('Need a simple public website'));ok(recent().project_intake.includes('Not answered'));ok(recent().project_intake.includes('Email mornings'));
  const stableRef=recent().reference;ok(/^PEIS-REQ-[0-9]{8}-[0-9A-F]{16}$/.test(stableRef));
- nextResponse=()=>({ok:false,json:async()=>({success:true,message:'Form submitted successfully!'})});
+ nextResponse=()=>({ok:false,json:async()=>({success:true,message:'The form was submitted successfully.'})});
  await clickSend();equal(calls.length,2);ok(status().includes('could not confirm'));equal(recent().reference,stableRef);
  nextResponse=()=>({ok:true,json:async()=>{throw Error('invalid JSON')}});
  await clickSend();equal(calls.length,3);ok(status().includes('could not confirm'));equal(recent().reference,stableRef);
@@ -215,6 +215,7 @@ record('Full form input handlers for website, spreadsheet and mobile app; vendor
  checkField('ack',true);checkField('sendConsent',true);
  vm.runInContext("select('packages','site2');state.auto['package:site2'].purpose='ACTIVE REQUIREMENT';state.auto['package:desk1']={purpose:'INACTIVE PRIVATE DRAFT'}",ctx);
  nextResponse=accepted;await clickSend();equal(calls.length,9);ok(recent().project_intake.includes('ACTIVE REQUIREMENT'));ok(!recent().project_intake.includes('INACTIVE PRIVATE DRAFT'));
+ if(process.env.PEIS_INQUIRY_PAYLOAD_PATH)fs.writeFileSync(process.env.PEIS_INQUIRY_PAYLOAD_PATH, JSON.stringify(JSON.parse(calls[7].options.body),null,2));
  results.push({name:'Explicit preliminary inquiry submission, minimal validation, consent, honeypot, activation refusal, HTTP/JSON/timeout failure, ambiguous retry, duplicate lock, changed inquiry, actual pricing, resume consent, payload limit, inactive answer isolation',cases:17});
  console.log(JSON.stringify({assertions:assertions.count,cases:results.reduce((a,b)=>a+b.cases,0),results},null,2));
 })().catch(e=>{console.error(e);process.exitCode=1;});
