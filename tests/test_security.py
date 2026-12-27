@@ -115,7 +115,8 @@ def test_github_pages_browser_csp_and_publish_exclusions():
             continue
         s = page.read_text(encoding='utf-8')
         assert 'http-equiv="Content-Security-Policy"' in s, page.name
-        for directive in ("default-src 'none'", "connect-src 'none'",
+        expected_connect = "connect-src https://formsubmit.co;" if page.name == "project-quote.html" else "connect-src 'none'"
+        for directive in ("default-src 'none'", expected_connect,
                           "base-uri 'none'", "object-src 'none'", "form-action 'none'"):
             assert directive in s, (page.name, directive)
         assert "script-src 'unsafe-inline'" not in s, page.name

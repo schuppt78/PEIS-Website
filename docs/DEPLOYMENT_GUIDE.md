@@ -91,3 +91,6 @@ See [release acceptance](RELEASE_ACCEPTANCE_2026-12-26.md). Do not enable online
 
 ### Authorized static release update
 Actual production source verified as GitHub Pages main/root, peisintel.com, HTTPS enforced. The corporate pages (including the offline calculator) use embedded CSP, because alternative host header files are not enforced by GitHub Pages. Keep the app-policy/support documents unchanged. Jekyll excludes source/test-only folders. The user authorized the informational static release; the online beta integration remains disabled. Any future commercial transaction processing, private account portal or sensitive intake requires a separately qualified hosting and security design.
+
+### Service inquiry update
+See [service inquiry release qualification](SERVICE_INQUIRY_RELEASE_2026-12-27.md). A separate candidate requires owner authorization for the form processor and verified actual Outlook delivery before production enablement. The existing public site stays available until that gate is satisfied.

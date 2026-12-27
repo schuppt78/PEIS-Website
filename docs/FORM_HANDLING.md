@@ -51,3 +51,6 @@ In accordance with Owner Review Corrective Directive 001, the proposed productio
    - Dispatches an encrypted webhook notification to the Owner's management channel;
    - Returns a structured confirmation JSON payload to the client.
 2. **Zero Deployment Gate**: This serverless function will remain dormant until explicit Owner authorization and environment binding setup.
+
+## Service project inquiries (separate from Founding Beta)
+See [direct service inquiry qualification](SERVICE_INQUIRY_RELEASE_2026-12-27.md). The preliminary configurator has a separate optional direct-email path under owner approval; the beta workflow remains unchanged. Keep delivery off until the selected provider has been activated and confirmed using synthetic end-to-end mailbox evidence.
