@@ -155,5 +155,15 @@ record('Full form input handlers for website, spreadsheet and mobile app; vendor
  // Print via direct browser beforeprint listener should populate the current report.
  for(const fn of events.beforeprint||[])fn();ok(map.get('printReport').textContent.includes('Synthetic steps answer'));
  results.push({name:'Download payloads, file-input resume/error handling and beforeprint event',cases:1});
+ // Copy/paste alternative uses the same import schema, limits and recalculation as files.
+ map.get('showJson').emit('click');const pasted=map.get('transferData').value;const parsed=JSON.parse(pasted);
+ equal(parsed.status,'READY_FOR_PEIS_REVIEW');equal(parsed.estimate.knownOneTimeRange,[500,750]);
+ map.get('showSummary').emit('click');ok(map.get('transferData').value.includes('CLIENT-PAID THIRD-PARTY PURCHASES'));
+ map.get('transferData').value='bad JSON';map.get('restorePasted').emit('click');ok(map.get('transferStatus').textContent.startsWith('Unable to resume:'));equal(map.get('total').textContent,'$500–$750');
+ const forged=JSON.parse(pasted);forged.estimate.knownOneTimeRange=[1,1];map.get('transferData').value=JSON.stringify(forged);map.get('restorePasted').emit('click');equal(map.get('total').textContent,'$500–$750');equal(map.get('transferStatus').textContent,'Saved intake resumed.');
+ map.get('transferData').value='x'.repeat(26*1024*1024);map.get('restorePasted').emit('click');ok(map.get('transferStatus').textContent.includes('25 MB'));
+ if(process.env.PEIS_QA_FIXTURE_PATH)fs.writeFileSync(process.env.PEIS_QA_FIXTURE_PATH,pasted);
+ results.push({name:'Copy/paste alternative, readable preview, tamper-resistant restoration, invalid and oversized data',cases:5});
+
  console.log(JSON.stringify({assertions:assertions.count,cases:results.reduce((a,b)=>a+b.cases,0),results},null,2));
 })().catch(e=>{console.error(e);process.exitCode=1;});

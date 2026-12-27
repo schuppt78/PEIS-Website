@@ -38,3 +38,6 @@ The homepage introduces the company and links to the separate Services and Produ
 
 ## Owner-selected Design B — Enterprise Intelligence
 The owner selected Design B. The home hero now uses the approved navy/teal ring and focus panel, with the same corporate navigation and mission/vision. Corporate pages and the local quote tool use the same dark design system. Lucevia detail pages are styled to match; PEIS technical and legal document interiors retain their readable existing contrast and diagrams, using the shared dark navigation/footer. Print styles remain light. The calculator JavaScript, prices, CSP, data-handoff rules, beta submission logic and legacy page routes are unchanged. Production approval remains explicitly pending.
+
+## Final acceptance update (December 26, 2026)
+The later [release acceptance record](RELEASE_ACCEPTANCE_2026-12-26.md) supersedes earlier review assertions about an unchanged calculator and beta delivery behavior. The calculator now includes a local copy/paste resume fallback, and beta intake is local/manual by default. Publication remains on hold.

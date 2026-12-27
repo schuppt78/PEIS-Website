@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'none'; object-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PEIS Founding Beta Program — Application Portal</title>
   <meta name="description" content="Apply to participate in the controlled PEIS Founding Beta Program for complex capital project evaluation and forensic analysis.">
@@ -76,7 +77,7 @@
             <span class="badge badge-operational" style="font-family: var(--font-mono); font-size: 0.72rem;">FORM_INTAKE_V2</span>
           </div>
 
-          <form id="founding-beta-form" novalidate>
+          <p class="beta-delivery-note">Prepare an application record in your browser. Download it and email it to <a href="mailto:contact@peisintel.com">contact@peisintel.com</a> when ready. This form does not send or store applications online.</p><noscript><p role="alert">Enable JavaScript to prepare a local application record, or contact PEIS by email.</p></noscript><form id="founding-beta-form" method="post" novalidate>
             <!-- Applicant Contact Information -->
             <div style="margin-bottom: 2rem;">
               <h3 style="font-size: 1.1rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem; margin-bottom: 1.25rem; color: var(--color-brand-dark);">
@@ -283,12 +284,13 @@
             <!-- Submission Disclaimers & Action -->
             <div style="background: var(--bg-surface-subtle); padding: 1.25rem; border-radius: var(--radius-md); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
               <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.5;">
-                <strong>Data Protection &amp; Confidentiality Boundary:</strong> By submitting this application, you confirm that no project documents, confidential records, proprietary customer information, CUI, classified data, PHI, credentials, passwords, or API keys have been submitted in this form. Submission does not guarantee acceptance. Actual project data transfer, if authorized, will occur through a separate controlled onboarding process.
+                <strong>Data Protection &amp; Confidentiality Boundary:</strong> By preparing this application, you confirm that no project documents, confidential records, proprietary customer information, CUI, classified data, PHI, credentials, passwords, or API keys have been submitted in this form. Sending your application does not guarantee acceptance. Actual project data transfer, if authorized, will occur through a separate controlled onboarding process.
               </p>
             </div>
 
-            <button type="submit" class="btn btn-accent btn-lg" style="width: 100%;">
-              Submit Founding Beta Application →
+            <p id="beta-validation" role="alert" class="form-error-summary" hidden>Correct the marked fields and select at least one capability.</p>
+            <button type="submit" class="btn btn-accent btn-lg" style="width: 100%;" disabled>
+              Prepare Founding Beta Application
             </button>
           </form>
         </div>
@@ -308,7 +310,7 @@
       </div>
 
       <p id="modal-summary-text" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-main); margin-bottom: 1.5rem;">
-        Your application record is available for review. Delivery status will be displayed here.
+        Your local application record is available for review. No online delivery is confirmed.
       </p>
 
       <div style="background: var(--bg-surface-subtle); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; font-size: 0.88rem; color: var(--text-muted);">

@@ -47,9 +47,9 @@ def test_unique_ids_landmarks_and_all_fragment_references():
 def test_calculator_script_identity_and_privacy():
     content=(ROOT/"project-quote.html").read_text(encoding="utf-8")
     body = re.search(r"<script>(.*?)</script>",content,re.S).group(1)
-    # This exact baseline is the independently regression-tested configurator;
+    # This exact candidate is the regression-tested configurator;
     # update the digest only when a changed calculator is verified.
-    assert hashlib.sha256(body.encode()).hexdigest()=="349063503cb157b268fa1891c81c198bf797b7ede784b0180e99fb8be6566695"
+    assert hashlib.sha256(body.encode()).hexdigest()=="9cf4723b60ca733f698168ea849f0afcedba9cf2c86ca44dd4a7d1ea215bc07f"
     for forbidden in ("fetch(", "XMLHttpRequest", "localStorage", "sessionStorage", "sendBeacon"):
         assert forbidden not in body
     assert "connect-src 'none'" in content and "form-action 'none'" in content
@@ -113,3 +113,12 @@ def test_corporate_home_and_service_categories():
     for label in ["Website Development","Desktop Applications","Private Mobile Apps"]:
         assert label in services
     assert 'aria-label="Service categories"' in services
+
+def test_unrelated_contractor_support_and_domain_verification_preserved():
+    # Existing app legal/support text and verification files must not change in the corporate redesign.
+    original = {"CNAME":"92870e940f6ad98104c1c0fee4e39f28698bc22e","construction-exam-prep-android-terms.html":"1092c5a503336e7fdbfa0634cfafd468124bf559","construction-exam-prep-privacy.html":"bc22ecad91af6ab023d1ce82b7944137d99c0758","contractor-exam-prep-support.html":"82e22f27a369c466984ecb5607326ce4f7bead96","contractor-exam-prep-third-party-notices.html":"0815c039f5978adb2a38d9fbef018068f049ac43","contractor-exam-prep-third-party-notices.txt":"297c9f0225b7d203d446f749a995d86c46181552","google57973221a69dfc63.html":"60f3ededa2e36bdfec39baab5648278f64d7626e"}
+    for name, expected in original.items():
+        data = (ROOT / name).read_bytes()
+        digest = hashlib.sha1(b"blob " + str(len(data)).encode() + bytes([0]) + data).hexdigest()
+        assert digest == expected, name
+

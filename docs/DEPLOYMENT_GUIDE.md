@@ -85,3 +85,6 @@ Before deploying to any public URL:
 2. Confirm corporate entity registration and business email address for legal disclosures.
 3. Review and execute formal legal review on `privacy.html`, `terms.html`, and `beta-terms.html`.
 4. Configure domain DNS records (CNAME / ALIAS) for `peisintel.com` pointing to chosen edge provider.
+
+## Corporate redesign release hold (December 26, 2026)
+See [release acceptance](RELEASE_ACCEPTANCE_2026-12-26.md). Do not enable online beta intake until separately authorized and qualified on the target host with verified challenge, durable storage, retention, and delivery controls. The calculator's exact script CSP hash must be regenerated in embedded and host policies whenever its inline JavaScript changes. Verify actual host HTTPS and security header enforcement before public release.
