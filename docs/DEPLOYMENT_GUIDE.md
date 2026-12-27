@@ -88,3 +88,6 @@ Before deploying to any public URL:
 
 ## Corporate redesign release hold (December 26, 2026)
 See [release acceptance](RELEASE_ACCEPTANCE_2026-12-26.md). Do not enable online beta intake until separately authorized and qualified on the target host with verified challenge, durable storage, retention, and delivery controls. The calculator's exact script CSP hash must be regenerated in embedded and host policies whenever its inline JavaScript changes. Verify actual host HTTPS and security header enforcement before public release.
+
+### Authorized static release update
+Actual production source verified as GitHub Pages main/root, peisintel.com, HTTPS enforced. The corporate pages (including the offline calculator) use embedded CSP, because alternative host header files are not enforced by GitHub Pages. Keep the app-policy/support documents unchanged. Jekyll excludes source/test-only folders. The user authorized the informational static release; the online beta integration remains disabled. Any future commercial transaction processing, private account portal or sensitive intake requires a separately qualified hosting and security design.

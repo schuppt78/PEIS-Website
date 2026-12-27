@@ -41,3 +41,6 @@ The owner selected Design B. The home hero now uses the approved navy/teal ring 
 
 ## Final acceptance update (December 26, 2026)
 The later [release acceptance record](RELEASE_ACCEPTANCE_2026-12-26.md) supersedes earlier review assertions about an unchanged calculator and beta delivery behavior. The calculator now includes a local copy/paste resume fallback, and beta intake is local/manual by default. Publication remains on hold.
+
+### Owner decision
+Owner authorized publication December 26, 2026, as a static informational and local-estimate release. See the chronological acceptance report for remaining host and native-device limitations. Online beta delivery is still not authorized.

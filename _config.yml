@@ -1,0 +1,12 @@
+# GitHub Pages branch build: publish the public presentation assets only.
+# Source and QA files remain available in the public GitHub repository itself.
+exclude:
+  - README.md
+  - docs
+  - functions
+  - scripts
+  - screenshots
+  - tests
+  - netlify.toml
+  - vercel.json
+  - _headers

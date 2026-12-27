@@ -101,3 +101,24 @@ def test_strict_script_allowlist_and_local_form_boundaries():
     assert 'name="peis-beta-auto-delivery"' not in beta
     assert 'method="post"' in beta and 'disabled>' in beta
     assert (BASE_DIR / 'beta-form.js').read_bytes() == (BASE_DIR / 'js/beta-form.js').read_bytes()
+
+
+def test_github_pages_browser_csp_and_publish_exclusions():
+    """GitHub Pages does not apply the alternative host header configuration."""
+    exceptions = {'construction-exam-prep-android-terms.html',
+                  'construction-exam-prep-privacy.html',
+                  'contractor-exam-prep-support.html',
+                  'contractor-exam-prep-third-party-notices.html',
+                  'google57973221a69dfc63.html'}
+    for page in BASE_DIR.glob('*.html'):
+        if page.name in exceptions:
+            continue
+        s = page.read_text(encoding='utf-8')
+        assert 'http-equiv="Content-Security-Policy"' in s, page.name
+        for directive in ("default-src 'none'", "connect-src 'none'",
+                          "base-uri 'none'", "object-src 'none'", "form-action 'none'"):
+            assert directive in s, (page.name, directive)
+        assert "script-src 'unsafe-inline'" not in s, page.name
+    config = (BASE_DIR / '_config.yml').read_text()
+    for folder in ('docs', 'functions', 'scripts', 'screenshots', 'tests'):
+        assert '  - ' + folder in config
