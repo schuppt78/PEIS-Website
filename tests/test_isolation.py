@@ -6,6 +6,7 @@ Verifies that the frozen baseline repository remains completely untouched.
 import os
 from pathlib import Path
 from datetime import datetime
+from unittest import SkipTest
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 PEIS_CORE_DIR = Path(r"C:\Users\schup\OneDrive\Desktop\PEIS v0.1")
@@ -13,8 +14,8 @@ PEIS_CORE_DIR = Path(r"C:\Users\schup\OneDrive\Desktop\PEIS v0.1")
 def test_peis_v01_exists_and_unmodified():
     """Verify that PEIS v0.1 exists and contains zero website files."""
     if not PEIS_CORE_DIR.exists():
-        # If running in a separate environment without PEIS v0.1, pass
-        return
+        # The separate owner machine is not accessible here. Do not report this as passed.
+        raise SkipTest("Owner-machine PEIS core directory not available; repository isolation checked separately.")
 
     # Check that no website-specific files were written into PEIS v0.1
     website_artifacts = ["sitemap.xml", "how-it-works.html", "founding-beta.html", "beta-terms.html"]

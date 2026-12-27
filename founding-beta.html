@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PEIS Founding Beta Program — Application Portal</title>
   <meta name="description" content="Apply to participate in the controlled PEIS Founding Beta Program for complex capital project evaluation and forensic analysis.">
@@ -14,36 +15,15 @@
   
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/corporate.css">
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="corp-skip">Skip to content</a>
 
   <!-- Site Header -->
-  <header class="site-header">
-    <div class="container nav-wrapper">
-      <a href="index.html" class="brand-link" aria-label="PEIS Home">
-        <img src="img/logo.svg" alt="Project Evaluation Intelligence System (PEIS)" width="200" height="38">
-      </a>
-      
-      <button class="mobile-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-      </button>
-
-      <nav class="main-nav" aria-label="Main Navigation">
-        <ul class="nav-list">
-          <li><a href="product.html" class="nav-link">Product</a></li>
-          <li><a href="use-cases.html" class="nav-link">Solutions</a></li>
-          <li><a href="how-it-works.html" class="nav-link">How PEIS Works</a></li>
-          <li><a href="use-cases.html" class="nav-link">Use Cases</a></li>
-          <li><a href="security.html" class="nav-link">Trust</a></li>
-          <li><a href="about.html" class="nav-link">Company</a></li>
-        </ul>
-        <div class="nav-cta-wrapper">
-          <a href="founding-beta.html" class="btn btn-primary btn-sm active" style="background: var(--color-brand-teal); border-color: var(--color-brand-teal);">Apply for Founding Beta</a>
-        </div>
-      </nav>
-    </div>
-  </header>
+  <header class="corp-header"><div class="corp-wrap corp-header-inner">
+<a class="corp-brand" href="index.html" aria-label="PEIS Intelligence LLC home"><img src="img/favicon.svg" width="40" height="40" alt=""><span><strong>PEIS Intelligence</strong><small>PEIS INTELLIGENCE LLC</small></span></a>
+<nav class="corp-nav" aria-label="Company navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="products.html" aria-current="page">Products</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="project-quote.html" class="corp-quote">Request a Quote</a></nav></div></header><nav class="corp-subnav" aria-label="PEIS product navigation"><div class="corp-wrap"><a href="peis-overview.html">PEIS overview</a><a href="product.html">Product details</a><a href="how-it-works.html">How PEIS Works</a><a href="capabilities.html">Capabilities</a><a href="use-cases.html">Use Cases</a><a href="validation.html">Validation</a><a href="security.html">Security</a><a href="founding-beta.html" aria-current="page">Founding Beta</a><a href="peis-mission.html">Product mission</a></div></nav>
 
   <main id="main-content">
     <!-- Hero Section -->
@@ -97,7 +77,7 @@
             <span class="badge badge-operational" style="font-family: var(--font-mono); font-size: 0.72rem;">FORM_INTAKE_V2</span>
           </div>
 
-          <form id="founding-beta-form" novalidate>
+          <p class="beta-delivery-note">Prepare an application record in your browser. Download it and email it to <a href="mailto:contact@peisintel.com">contact@peisintel.com</a> when ready. This form does not send or store applications online.</p><noscript><p role="alert">Enable JavaScript to prepare a local application record, or contact PEIS by email.</p></noscript><form id="founding-beta-form" method="post" novalidate>
             <!-- Applicant Contact Information -->
             <div style="margin-bottom: 2rem;">
               <h3 style="font-size: 1.1rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem; margin-bottom: 1.25rem; color: var(--color-brand-dark);">
@@ -304,12 +284,13 @@
             <!-- Submission Disclaimers & Action -->
             <div style="background: var(--bg-surface-subtle); padding: 1.25rem; border-radius: var(--radius-md); margin-bottom: 2rem; border: 1px solid var(--border-subtle);">
               <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.5;">
-                <strong>Data Protection &amp; Confidentiality Boundary:</strong> By submitting this application, you confirm that no project documents, confidential records, proprietary customer information, CUI, classified data, PHI, credentials, passwords, or API keys have been submitted in this form. Submission does not guarantee acceptance. Actual project data transfer, if authorized, will occur through a separate controlled onboarding process.
+                <strong>Data Protection &amp; Confidentiality Boundary:</strong> By preparing this application, you confirm that no project documents, confidential records, proprietary customer information, CUI, classified data, PHI, credentials, passwords, or API keys have been submitted in this form. Sending your application does not guarantee acceptance. Actual project data transfer, if authorized, will occur through a separate controlled onboarding process.
               </p>
             </div>
 
-            <button type="submit" class="btn btn-accent btn-lg" style="width: 100%;">
-              Submit Founding Beta Application →
+            <p id="beta-validation" role="alert" class="form-error-summary" hidden>Correct the marked fields and select at least one capability.</p>
+            <button type="submit" class="btn btn-accent btn-lg" style="width: 100%;" disabled>
+              Prepare Founding Beta Application
             </button>
           </form>
         </div>
@@ -324,18 +305,18 @@
         <div style="width: 60px; height: 60px; background: #ECFDF5; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 2rem; color: #059669; margin-bottom: 1rem;">
           ✓
         </div>
-        <h2 id="modal-title" style="font-size: 1.6rem; margin-bottom: 0.5rem;">Application Received</h2>
+        <h2 id="modal-title" style="font-size: 1.6rem; margin-bottom: 0.5rem;">Application record</h2>
         <span id="modal-ref-number" class="badge badge-operational" style="font-size: 0.95rem; padding: 6px 14px;">PEIS-BETA-0000</span>
       </div>
 
       <p id="modal-summary-text" style="font-size: 0.95rem; line-height: 1.6; color: var(--text-main); margin-bottom: 1.5rem;">
-        Thank you. Your Founding Beta application has been safely recorded.
+        Your local application record is available for review. No online delivery is confirmed.
       </p>
 
       <div style="background: var(--bg-surface-subtle); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; font-size: 0.88rem; color: var(--text-muted);">
-        <strong style="color: var(--color-brand-dark); display: block; margin-bottom: 0.5rem;">Next Steps in Manual Review:</strong>
+        <strong style="color: var(--color-brand-dark); display: block; margin-bottom: 0.5rem;">Next Steps (after PEIS confirms receipt):</strong>
         <ol style="margin-left: 1.2rem; margin-bottom: 0;">
-          <li>Our review committee evaluates your project parameters against cohort capacity.</li>
+          <li>Keep your record. If online delivery is not confirmed, email a non-sensitive record to contact@peisintel.com. The team reviews applications against cohort capacity after receipt.</li>
           <li>Qualified candidates will be contacted via business email to schedule an intake briefing.</li>
           <li>Document ingestion is arranged under bilateral Non-Disclosure Agreements.</li>
         </ol>
@@ -343,70 +324,19 @@
 
       <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
         <button id="copy-record-btn" class="btn btn-secondary" style="flex: 1;">Copy Application Record</button>
-        <button id="download-record-btn" class="btn btn-secondary" style="flex: 1;">Download Receipt (.JSON)</button>
+        <button id="download-record-btn" class="btn btn-secondary" style="flex: 1;">Download Record (.JSON)</button>
         <button id="modal-close-btn" class="btn btn-primary" style="flex: 1;">Close Window</button>
       </div>
     </div>
   </div>
 
   <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="brand-link" style="filter: brightness(0) invert(1);">
-            <img src="img/logo.svg" alt="PEIS Logo" width="180" height="34">
-          </a>
-          <p>
-            Evidence-based project intelligence platform transforming fragmented records into structured, traceable evaluation.
-          </p>
-          <div style="margin-top: 1rem;">
-            <span class="badge badge-validation">Internal Test Baseline Passing</span>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h4>Platform</h4>
-          <ul class="footer-links">
-            <li><a href="product.html">Product Overview</a></li>
-            <li><a href="how-it-works.html">How PEIS Works</a></li>
-            <li><a href="capabilities.html">Capability Matrix</a></li>
-            <li><a href="use-cases.html">Industry Use Cases</a></li>
-            <li><a href="validation.html">Validation &amp; Testing</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Governance</h4>
-          <ul class="footer-links">
-            <li><a href="security.html">Security Principles</a></li>
-            <li><a href="founding-beta.html">Founding Beta Program</a></li>
-            <li><a href="about.html">About &amp; Mission</a></li>
-            <li><a href="contact.html">Contact &amp; Inquiries</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Legal &amp; Beta</h4>
-          <ul class="footer-links">
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms of Use</a></li>
-            <li><a href="beta-terms.html">Beta Program Terms</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <div>&copy; 2026 PEIS Intelligence LLC. All rights reserved.</div>
-        <div class="footer-legal-links">
-          <a href="privacy.html">Privacy</a>
-          <a href="terms.html">Terms</a>
-          <a href="beta-terms.html">Beta Agreement</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </div>
-    </div>
-  </footer>
+  <footer class="corp-footer"><div class="corp-wrap corp-footer-grid">
+<div><a class="corp-footer-brand" href="index.html">PEIS Intelligence LLC</a><p>Custom software development and product research.</p><a href="mailto:contact@peisintel.com">contact@peisintel.com</a></div>
+<div><h2>Services</h2><a href="services.html">Development services</a><a href="portfolio.html">Project examples</a><a href="project-quote.html">Request a quote</a></div>
+<div><h2>Products</h2><a href="peis-overview.html">PEIS</a><a href="lucevia.html">Lucevia</a><a href="validation.html">PEIS validation</a><a href="security.html">PEIS security</a></div>
+<div><h2>Company</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="beta-terms.html">Beta terms</a></div>
+</div><div class="corp-wrap corp-footer-bottom">&copy; 2026 PEIS Intelligence LLC. All rights reserved.</div></footer>
 
   <script src="js/main.js"></script>
   <script src="js/beta-form.js"></script>

@@ -12,6 +12,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 EXPECTED_PAGES = [
     "index.html",
+    "services.html",
+    "products.html",
+    "portfolio.html",
+    "project-quote.html",
+    "peis-overview.html",
+    "peis-mission.html",
     "product.html",
     "how-it-works.html",
     "capabilities.html",
@@ -103,7 +109,7 @@ def test_seo_and_accessibility_meta():
         assert "<title>" in content, f"Missing <title> in {page}"
         assert 'name="viewport"' in content, f"Missing responsive viewport in {page}"
         assert 'name="description"' in content, f"Missing meta description in {page}"
-        assert 'class="skip-link"' in content, f"Missing accessible skip-link in {page}"
+        assert re.search(r'<a\b[^>]*href="#main-content"[^>]*>[^<]*Skip', content, re.I), f"Missing accessible skip-link in {page}"
         assert 'id="main-content"' in content, f"Missing main content landmark in {page}"
 
 def test_founding_beta_form_fields():
@@ -172,7 +178,7 @@ def test_scope_isolation_and_forbidden_products():
 
 def test_authoritative_statements():
     """Verify the conceptual chain, internal validation baseline statement, human-in-the-loop presence, and validation boundaries."""
-    home_content = (BASE_DIR / "index.html").read_text(encoding="utf-8")
+    home_content = (BASE_DIR / "peis-overview.html").read_text(encoding="utf-8")
     val_content = (BASE_DIR / "validation.html").read_text(encoding="utf-8")
     beta_content = (BASE_DIR / "founding-beta.html").read_text(encoding="utf-8")
     contact_content = (BASE_DIR / "contact.html").read_text(encoding="utf-8")
@@ -214,46 +220,30 @@ def test_no_absolute_or_unsubstantiated_claims():
             assert term not in content, f"Page {page} contains forbidden claim term '{term}'"
 
 def test_standardized_sitewide_navigation():
-    """Verify approved navigation for legacy PEIS pages, homepage, and Lucevia pages."""
-    legacy_peis_pages = [
-        page for page in EXPECTED_PAGES
-        if page not in ("index.html", "lucevia.html", "lucevia-beta.html")
+    """Ensure corporate navigation and preserved product-specific navigation are available."""
+    company_routes = [
+        "index.html", "services.html", "products.html", "portfolio.html",
+        "about.html", "contact.html", "project-quote.html",
     ]
-
-    legacy_labels = [
-        "Product",
-        "Solutions",
-        "How PEIS Works",
-        "Use Cases",
-        "Trust",
-        "Company",
-        "Apply for Founding Beta",
+    product_routes = [
+        "peis-overview.html", "product.html", "how-it-works.html", "capabilities.html",
+        "use-cases.html", "validation.html", "security.html", "founding-beta.html",
+        "peis-mission.html",
     ]
-
-    for page in legacy_peis_pages:
+    def routes(content, nav_label):
+        nav = re.search(r'<nav\b[^>]*aria-label="' + re.escape(nav_label) + r'"[^>]*>(.*?)</nav>', content, re.S)
+        assert nav, f"Missing {nav_label}"
+        return re.findall(r'href="([^"]+)"', nav.group(1))
+    for page in EXPECTED_PAGES:
         content = (BASE_DIR / page).read_text(encoding="utf-8")
-        assert 'class="main-nav"' in content, f"Page {page} missing main-nav"
-        for label in legacy_labels:
-            assert label in content, f"Page {page} missing standard nav label '{label}'"
-
-    home_content = (BASE_DIR / "index.html").read_text(encoding="utf-8")
-    assert 'class="main-nav"' in home_content
-    for label in [
-        "PEIS",
-        "Lucevia",
-        "How PEIS Works",
-        "Use Cases",
-        "Trust",
-        "Company",
-        "PEIS Founding Beta",
-    ]:
-        assert label in home_content, f"Homepage missing approved nav label '{label}'"
-
+        assert routes(content, "Company navigation") == company_routes, f"Navigation mismatch in {page}"
+    for page in product_routes:
+        content = (BASE_DIR / page).read_text(encoding="utf-8")
+        assert routes(content, "PEIS product navigation") == product_routes, f"PEIS navigation mismatch in {page}"
     for page in ("lucevia.html", "lucevia-beta.html"):
         content = (BASE_DIR / page).read_text(encoding="utf-8")
-        assert 'class="lv-nav"' in content, f"Page {page} missing Lucevia navigation"
-        for label in ["PEIS", "Lucevia", "Company", "Lucevia beta details"]:
-            assert label in content, f"Page {page} missing Lucevia nav label '{label}'"
+        assert routes(content, "Lucevia product navigation") == ["lucevia.html", "lucevia-beta.html"]
+
 def test_email_normalization():
     """Keep the general inquiry mailbox exception limited to the approved contact link."""
     forbidden_emails = [
