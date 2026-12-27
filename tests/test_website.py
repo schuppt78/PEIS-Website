@@ -245,7 +245,7 @@ def test_standardized_sitewide_navigation():
         assert routes(content, "Lucevia product navigation") == ["lucevia.html", "lucevia-beta.html"]
 
 def test_email_normalization():
-    """Keep the general inquiry mailbox exception limited to the approved contact link."""
+    """Allow the explicitly approved service inquiry address only on relevant service and privacy pages."""
     forbidden_emails = [
         "beta@peisintel.com",
         "inquiries@peisintel.com",
@@ -262,9 +262,15 @@ def test_email_normalization():
         if page == "contact.html":
             approved_link = '<a href="mailto:todd@peisintel.com?subject=peis%20general%20inquiry">todd@peisintel.com</a>'
             assert content.count(approved_link) == 1
+            service_link = '<a class="corp-text-link" href="mailto:todd@peisintel.com?subject=peis%20project%20quote">todd@peisintel.com</a>'
+            assert content.count(service_link) == 1
+            content = content.replace(service_link, "", 1)
             assert "<form" not in content
             assert "inquiry recorded" not in content
             content = content.replace(approved_link, "", 1)
+        if page in ("project-quote.html", "privacy.html"):
+            assert "todd@peisintel.com" in content
+            content = content.replace("todd@peisintel.com", "")
         for bad_email in forbidden_emails:
             assert bad_email not in content, f"Page {page} contains unconfirmed or forbidden email address '{bad_email}'"
     

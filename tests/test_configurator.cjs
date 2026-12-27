@@ -24,9 +24,10 @@ class Elem{
  querySelector(sel){return this.querySelectorAll(sel)[0]||null}
 }
 const map=new Map(ids.map(id=>[id,new Elem('div')])),doc={getElementById:id=>map.get(id)||null,createElement:tag=>new Elem(tag),body:new Elem('body')};
-const ctx={document:doc,console,Intl,Date,URL:{createObjectURL(b){lastBlob=b;return 'blob:mock'},revokeObjectURL(){}},Blob,window:{print(){printCount++},confirm(){return confirmAnswer},addEventListener(k,f){(events[k]??=[]).push(f)}},setTimeout(){},clearTimeout,assert:{equal,deepEqual:equal,ok,throws},record:(name,count)=>results.push({name,cases:count}),downloads};
+let calls=[],nextResponse;
+const ctx={crypto:require('crypto').webcrypto,AbortController,fetch:async(url,options)=>{calls.push({url,options});if(!nextResponse)throw Error('Unplanned submission in test');return nextResponse();},document:doc,console,Intl,Date,URL:{createObjectURL(b){lastBlob=b;return 'blob:mock'},revokeObjectURL(){}},Blob,window:{print(){printCount++},confirm(){return confirmAnswer},addEventListener(k,f){(events[k]??=[]).push(f)}},setTimeout(){},clearTimeout,assert:{equal,deepEqual:equal,ok,throws},record:(name,count)=>results.push({name,cases:count}),downloads};
 vm.createContext(ctx);
-const script=src.match(/<script>([\s\S]*?)<\/script>/)[1];vm.runInContext(script,ctx,{filename:'configurator.js'});
+const script=src.match(/<script>([\s\S]*?)<\/script>/)[1];vm.runInContext(script.replace('const QUOTE_SUBMISSION_ENABLED=false;','const QUOTE_SUBMISSION_ENABLED=true;'),ctx,{filename:'configurator.js'});
 vm.runInContext(`
 const eq=(a,b,m)=>assert.deepEqual(JSON.parse(JSON.stringify(a)),JSON.parse(JSON.stringify(b)),m);
 const testEqual=(id,expected)=>assert.equal($(id).textContent,expected,id);
@@ -165,5 +166,55 @@ record('Full form input handlers for website, spreadsheet and mobile app; vendor
  if(process.env.PEIS_QA_FIXTURE_PATH)fs.writeFileSync(process.env.PEIS_QA_FIXTURE_PATH,pasted);
  results.push({name:'Copy/paste alternative, readable preview, tamper-resistant restoration, invalid and oversized data',cases:5});
 
+
+ // Submission transport is mocked; no real network or customer data.
+ const clickSend=()=>Promise.all(map.get('sendInquiry').emit('click'));
+ const status=()=>map.get('inquiryStatus').textContent;
+ const setField=(k,v)=>{map.get(k).value=v;map.get(k).emit('input')};
+ const checkField=(k,v)=>{map.get(k).checked=v;map.get(k).emit('change')};
+ const accepted=()=>({ok:true,json:async()=>({success:'true',message:'Form submitted successfully!'})});
+ const recent=()=>JSON.parse(calls[calls.length-1].options.body);
+ vm.runInContext('reset()',ctx);checkField('sendConsent',false);
+ equal(calls.length,0,'No network send during UI or export/import tests');
+ await clickSend();equal(calls.length,0);ok(status().includes('Permission to submit'));
+ for(const [k,v] of Object.entries({business:'Fictional QA LLC',contact:'QA Example',email:'wrong',objective:'Need a simple public website',phone:'555-0100',contactPreference:'Email mornings'}))setField(k,v);
+ checkField('ack',true);checkField('sendConsent',true);
+ await clickSend();equal(calls.length,0);ok(status().includes('Valid email address'));
+ setField('email','qa@example.test');checkField('sendConsent',false);
+ await clickSend();equal(calls.length,0);ok(status().includes('Permission'));
+ checkField('sendConsent',true);map.get('inquiryHoney').value='bot';
+ await clickSend();equal(calls.length,0);ok(status().includes('not submitted'));
+ map.get('inquiryHoney').value='';
+ nextResponse=()=>({ok:true,json:async()=>({success:'false',message:'This form needs Activation.'})});
+ await clickSend();equal(calls.length,1);ok(status().includes('could not confirm'));equal(recent().package,'Not selected — recommend during consultation');equal(recent().email,'qa@example.test');ok(recent().project_intake.includes('Need a simple public website'));ok(recent().project_intake.includes('Not answered'));ok(recent().project_intake.includes('Email mornings'));
+ const stableRef=recent().reference;ok(/^PEIS-REQ-[0-9]{8}-[0-9A-F]{16}$/.test(stableRef));
+ nextResponse=()=>({ok:false,json:async()=>({success:true,message:'Form submitted successfully!'})});
+ await clickSend();equal(calls.length,2);ok(status().includes('could not confirm'));equal(recent().reference,stableRef);
+ nextResponse=()=>({ok:true,json:async()=>{throw Error('invalid JSON')}});
+ await clickSend();equal(calls.length,3);ok(status().includes('could not confirm'));equal(recent().reference,stableRef);
+ nextResponse=()=>{throw Error('network timeout')};
+ await clickSend();equal(calls.length,4);ok(status().includes('could not confirm'));ok(map.get('objective').value.includes('Need a simple'));
+ nextResponse=()=>({ok:true,json:async()=>({success:'true',message:'Activation required'})});
+ await clickSend();equal(calls.length,5);ok(status().includes('could not confirm'));
+ nextResponse=()=>({ok:true,json:async()=>({success:'true'})});
+ await clickSend();equal(calls.length,6);ok(status().includes('could not confirm'));
+ let release;nextResponse=()=>new Promise(resolve=>{release=resolve});
+ const sending=clickSend();await Promise.resolve();ok(map.get('sendInquiry').disabled);
+ await clickSend();equal(calls.length,7);release(accepted());await sending;ok(status().includes('accepted for email delivery'));ok(status().includes(stableRef));ok(map.get('sendInquiry').disabled);
+ await clickSend();equal(calls.length,7);
+ setField('objective','Edited project');ok(!map.get('sendInquiry').disabled);
+ vm.runInContext("select('packages','site2');check('assistChoices','Select Domain registration walkthrough')",ctx);
+ nextResponse=accepted;await clickSend();equal(calls.length,8);equal(recent().preliminary_estimate,'$550–$800');ok(recent().project_intake.includes('$275–$400'));ok(recent().project_intake.includes('Client purchases, owns'));ok(recent().reference!==stableRef);
+ equal(calls[7].options.method,'POST');equal(calls[7].options.credentials,'omit');equal(calls[7].options.redirect,'error');equal(calls[7].options.headers.Accept,'application/json');
+ // New or restored answers require fresh consent; never automatically send.
+ map.get('showJson').emit('click');const saved=map.get('transferData').value;map.get('restorePasted').emit('click');equal(map.get('sendConsent').checked,false);equal(calls.length,8);
+ checkField('sendConsent',true);setField('objective','x'.repeat(85*1024));await clickSend();equal(calls.length,8);ok(status().includes('too large'));
+ // Old hidden/inactive feature answers must not be sent; selected feature detail is preserved.
+ vm.runInContext('reset()',ctx);
+ for(const [k,v] of Object.entries({business:'QA2',contact:'QA2',email:'qa2@example.test',objective:'Workflow test'}))setField(k,v);
+ checkField('ack',true);checkField('sendConsent',true);
+ vm.runInContext("select('packages','site2');state.auto['package:site2'].purpose='ACTIVE REQUIREMENT';state.auto['package:desk1']={purpose:'INACTIVE PRIVATE DRAFT'}",ctx);
+ nextResponse=accepted;await clickSend();equal(calls.length,9);ok(recent().project_intake.includes('ACTIVE REQUIREMENT'));ok(!recent().project_intake.includes('INACTIVE PRIVATE DRAFT'));
+ results.push({name:'Explicit preliminary inquiry submission, minimal validation, consent, honeypot, activation refusal, HTTP/JSON/timeout failure, ambiguous retry, duplicate lock, changed inquiry, actual pricing, resume consent, payload limit, inactive answer isolation',cases:17});
  console.log(JSON.stringify({assertions:assertions.count,cases:results.reduce((a,b)=>a+b.cases,0),results},null,2));
 })().catch(e=>{console.error(e);process.exitCode=1;});
