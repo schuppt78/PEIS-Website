@@ -1,0 +1,52 @@
+/* Generated PEIS design concept: editorial; local assets, no runtime dependency. */
+.peis-design{--corp-ink:#eef4f8;--corp-muted:#b7cad9;--corp-green:#79dfcc;--corp-teal:#79dfcc;--corp-navy:#101e31;--corp-panel:#172e43;--corp-line:#48637a;--design-radius:14px;--design-space:76px;--corp-tint:#172e43;color:var(--corp-ink);background:var(--corp-navy);}
+.peis-design .corp-wrap{width:min(1180px,calc(100% - 56px));}
+.peis-design .corp-header,.peis-design .corp-footer{background:var(--corp-navy);}
+.peis-design .corp-brand small{font-size:.68rem;}
+.peis-design .corp-nav a{min-height:44px;}
+.peis-design .corp-hero{background:radial-gradient(ellipse at 80% 24%,var(--corp-panel),transparent 54%),var(--corp-navy);}
+.peis-design .corp-hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,58px);padding:var(--design-space) 0 46px;align-items:center;}
+.peis-design .corp-hero h1{font-size:clamp(2.4rem,4.65vw,4.25rem);letter-spacing:-.052em;line-height:1.07;}
+.peis-design .corp-hero .corp-lead{max-width:570px;}
+.peis-design .b-pane{min-height:0;display:flex;flex-direction:column;align-items:stretch;overflow:visible;gap:12px;}
+.peis-design .design-photo{margin:0;overflow:hidden;border:1px solid var(--corp-line);border-radius:var(--design-radius);background:var(--corp-panel);}
+.peis-design .design-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;}
+.peis-design .design-photo figcaption{font-size:.8rem;padding:8px 12px;color:var(--corp-muted);line-height:1.35;}
+.peis-design .b-panel{position:static;width:100%;background:var(--corp-panel);border:1px solid var(--corp-line);border-radius:var(--design-radius);box-shadow:none;padding:16px 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;}
+.peis-design .b-panel .corp-kicker{grid-column:1/-1;margin-bottom:4px!important;}
+.peis-design .b-panel strong{margin:0 0 6px;font-size:1rem;grid-row:2;}
+.peis-design .b-panel span{font-size:.88rem;color:var(--corp-muted);grid-row:3;}
+.peis-design .b-panel hr{display:none;}
+.peis-design .b-strip{gap:12px 24px;color:var(--corp-muted);}
+.peis-design .corp-section{padding:var(--design-space) 0;}
+.peis-design .corp-section-tight{padding-top:28px;}
+.peis-design .corp-section-heading h2{font-size:clamp(1.8rem,3.3vw,2.65rem);}
+.peis-design .corp-service-card,.peis-design .corp-detail-card,.peis-design .corp-product,.peis-design .corp-list-panel,.peis-design .corp-responsibility,.peis-design .corp-cta{border-radius:var(--design-radius);background:var(--corp-panel);border-color:var(--corp-line);}
+.peis-design .corp-product{border-top:3px solid var(--corp-teal);}
+.peis-design .corp-service-card,.peis-design .corp-detail-card,.peis-design .corp-product{padding:clamp(20px,2.7vw,32px);}
+.peis-design .corp-service-card p,.peis-design .corp-detail-card p{font-size:1rem;}
+.peis-design .corp-text-link{min-height:44px;display:inline-flex;align-items:center;align-self:flex-start;}
+.peis-design .corp-button,.peis-design .corp-nav a.corp-quote{border-radius:calc(var(--design-radius) * .6);}
+.peis-design .corp-page-intro{background:radial-gradient(ellipse at 85% 22%,var(--corp-panel),transparent 70%),var(--corp-navy);}
+.peis-design .design-intro-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:35px;align-items:center;}
+.peis-design .design-intro-grid .corp-actions{gap:8px;}
+.peis-design .design-intro-grid .corp-button{min-height:44px;padding:10px 14px;}
+.peis-design .corp-example-visual{height:185px;border-radius:calc(var(--design-radius) * .8);background:#dfefec;}
+.peis-design .corp-example-web>div:first-child span{background:#26786d;}
+.peis-design .corp-small,.peis-design .corp-kicker{color:var(--corp-teal);}
+.peis-design a:focus-visible,.peis-design button:focus-visible{outline:3px solid var(--corp-teal);outline-offset:4px;}
+.peis-design .corp-button,.peis-design .corp-text-link{transition:background-color .15s ease,color .15s ease,border-color .15s ease;} .peis-design .corp-service-card,.peis-design .corp-product{transition:border-color .15s ease;} @media(hover:hover){.peis-design .corp-service-card:hover,.peis-design .corp-product:hover{border-color:var(--corp-teal);}}
+@media(max-width:850px){.peis-design .corp-hero-grid,.peis-design .design-intro-grid{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:38px;}.peis-design .corp-section{padding:44px 0;}.peis-design .corp-section-tight{padding-top:24px;}.peis-design .design-intro-grid{padding-block:0;}.peis-design .b-pane{max-width:680px;}}
+@media(max-width:570px){.peis-design .corp-wrap{width:calc(100% - 32px);}.peis-design .corp-hero h1{font-size:clamp(2.15rem,8.8vw,3.1rem);}.peis-design .b-panel{display:flex;flex-direction:column;gap:0;}.peis-design .b-panel strong{margin-top:9px;}.peis-design .b-panel hr{display:block;margin:12px 0;}.peis-design .corp-service-card,.peis-design .corp-product,.peis-design .corp-detail-card{padding:20px;}.peis-design .corp-section{padding:38px 0;}.peis-design .corp-section-tight{padding-top:18px;}}
+@media(prefers-reduced-motion:reduce){.peis-design *, .peis-design *::before,.peis-design *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}
+@media print{.peis-design,.peis-design .corp-hero,.peis-design .corp-page-intro,.peis-design .b-panel,.peis-design .corp-service-card,.peis-design .corp-detail-card,.peis-design .corp-product,.peis-design .corp-cta{color:#111;background:#fff;box-shadow:none;border-color:#aaa;}.peis-design .design-photo{display:none;}.peis-design .b-panel strong,.peis-design .b-panel span,.peis-design .corp-kicker{color:#111!important;}}
+
+/* Consistent navigation tabs for the approved corporate design. */
+.peis-design .corp-header-inner{flex-direction:column;align-items:flex-start;gap:8px;padding-block:14px 12px}
+.peis-design .corp-nav{justify-content:center;width:100%;gap:6px}
+.peis-design .corp-nav a{border:1px solid #416579;border-radius:6px;padding:9px 13px;min-height:44px;background:#193448;text-decoration:none;white-space:nowrap}
+.peis-design .corp-nav a[aria-current=page]{border-color:#a1e4d8;background:#244a59;color:#acf0e3;text-decoration:none}
+.peis-design .corp-nav a:hover{border-color:#a1e4d8;color:#acf0e3;text-decoration:none}
+.peis-design .corp-nav a.corp-quote{border-color:#b3e8dc;background:#b3e8dc!important;color:#173e40!important}
+.peis-design .corp-nav a.corp-quote:hover{background:#91d6c8!important}
+@media(max-width:570px){.peis-design .corp-nav{justify-content:flex-start;gap:5px}.peis-design .corp-nav a{font-size:.78rem;padding:8px 10px}}
