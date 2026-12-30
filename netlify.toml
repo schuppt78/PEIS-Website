@@ -11,4 +11,4 @@
     X-XSS-Protection = "1; mode=block"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-QXNuOLvyZf8hhlnNpfU8gi4xSBPch9C6bK8C0oEUF/4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self' data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none';"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-zt7H+NrktWgi6FB5wrwVj5Kvjp94df9tr5zmW3pC3xg='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self' data:; connect-src 'self' https://formsubmit.co; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'none';"
