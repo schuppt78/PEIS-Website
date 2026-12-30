@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-prASKAZA+WcGE0kxCkKxeIpVzcS1RcpAclByDGtHSyE='; style-src 'self' 'unsafe-inline'; connect-src https://formsubmit.co; img-src data:; base-uri 'none'; form-action https://formsubmit.co; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-zsVdZsmgdjG1TC4+YomeUsWjnafHsHzTKj5AGM7Dxg0=' https://static.cloudflareinsights.com/beacon.min.js; style-src 'self' 'unsafe-inline'; connect-src https://api.web3forms.com https://cloudflareinsights.com; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Request a Project Quote | PEIS Intelligence LLC</title><meta name="description" content="Configure your website, desktop or private application project and view preliminary pricing. Export the intake for review."><link rel="canonical" href="https://peisintel.com/project-quote.html">
 <style>
 :root{--ink:#172d40;--muted:#586b79;--brand:#254963;--blue:#416f8c;--line:#d6e0e7;--panel:#fff;--bg:#f3f6f8;--accent:#eef4f7;--good:#226044;--warn:#8b5019;--radius:13px}
@@ -269,8 +269,8 @@ button.secondary,button.remove{background:#142840;border-color:#607782;color:var
 <h3 style="margin-top:18px">Complex or unusual requirements</h3><p class="muted">Select any that apply. Base package estimates do not include unpriced complex work. PEIS will scope and quote these requirements separately where necessary.</p><div id="complexityOptions"></div><div class="note"><strong>Your responsibilities:</strong> purchase, own, manage and renew required third-party services; supply authorized content and accurate business information; provide authorized account access securely; identify legal and regulatory requirements and obtain appropriate professional review; review designs, scope, pricing and final deliverables. PEIS will identify anticipated dependencies and estimated costs before purchasing decisions where reasonably possible.</div>
 </section></details><section id="review"><div class="section-title"><h2>Send your inquiry</h2></div><p>No commitment or payment is required. Todd will contact you to discuss your goals, design, workflow, timeline and actual price. Any estimate shown is preliminary, and third-party costs are separate.</p>
 <label class="checkbox"><input type="checkbox" id="ack"><span>I understand that pricing is preliminary and any third-party costs are my responsibility. *</span></label>
-<label class="checkbox"><input type="checkbox" id="sendConsent"><span>I agree that PEIS may contact me about this inquiry. I have not included confidential information. FormSubmit processes submissions for email delivery and may retain them for 30 days. <a href="privacy.html">Privacy policy</a>. *</span></label>
-<div class="quote-send-box" ><h3>Send to Todd at PEIS Intelligence</h3><p>Submit your inquiry directly from this website. No email app, payment, purchase or agreement is required. You will receive a personal follow-up after PEIS reviews your project.</p><div class="actions"><button type="button" id="sendInquiry" disabled>Submit project inquiry</button></div><div id="hostedFallback" hidden><p class="muted">If the direct submission cannot be confirmed, you may try the same email service in a new tab. This is a separate attempt and may send a duplicate if the earlier delivery was delayed.</p><button type="button" id="hostedSubmit" class="secondary">Try hosted form submission</button></div><p id="inquiryStatus" class="status" role="status" aria-live="polite" style="margin:12px 0 0"></p><div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Leave this blank<input id="inquiryHoney" type="text" tabindex="-1" autocomplete="off"></label></div></div>
+<label class="checkbox"><input type="checkbox" id="sendConsent"><span>I agree that PEIS may contact me about this inquiry. I have not included confidential information. Web3Forms processes project inquiries for email delivery and storage under its retention policy. <a href="privacy.html">Privacy policy</a>. *</span></label>
+<div class="quote-send-box" ><h3>Send to Todd at PEIS Intelligence</h3><p>Submit your inquiry directly from this website. No email app, payment, purchase or agreement is required. You will receive a personal follow-up after PEIS reviews your project.</p><div class="actions"><button type="button" id="sendInquiry" disabled>Submit project inquiry</button></div><div id="emailFallback" hidden><p class="muted">Your answers are still available. You can open an email with your reference and a short summary, and attach your saved full intake if needed.</p><a class="secondary" id="emailFallbackLink" href="mailto:todd@peisintel.com">Open email to PEIS</a></div><p id="inquiryStatus" class="status" role="status" aria-live="polite" style="margin:12px 0 0"></p><div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden"><label>Leave this blank<input id="inquiryHoney" type="text" tabindex="-1" autocomplete="off"></label></div></div>
 <details class="details-card save-options"><summary class="details-head"><strong>Optional: save, resume or print your inquiry</strong></summary><details class="details-card"><summary class="details-head"><strong>Detailed intake completion</strong></summary><p id="readiness" class="status" role="status" aria-live="polite"></p></details><h3>Keep a copy or resume later</h3><div class="actions"><button type="button" id="downloadJson">Download editable intake data</button><button type="button" class="secondary" id="downloadText">Download readable summary</button><button type="button" class="secondary" id="print">Print / save PDF</button><button type="button" class="secondary" id="import">Resume from saved intake</button><input type="file" id="importFile" accept=".json,application/json" hidden></div>
 <details class="details-card" id="localTransfer"><summary class="details-head"><strong>Copy or paste intake data (download alternative)</strong></summary><p class="muted">If a download is blocked, show your intake or summary and copy the text into a private local file. To resume, paste a previously saved intake JSON record below. Restoring replaces this form’s current answers. No text is sent to PEIS automatically.</p><div class="actions"><button type="button" class="secondary small" id="showJson">Show intake JSON</button><button type="button" class="secondary small" id="showSummary">Show readable summary</button></div><label class="field" style="margin-top:12px"><span>Intake data or readable summary</span><textarea id="transferData" rows="10" spellcheck="false" placeholder="Show the current intake, or paste saved intake JSON here."></textarea></label><div class="actions"><button type="button" class="secondary small" id="restorePasted">Restore pasted intake</button></div><p id="transferStatus" role="status" aria-live="polite" class="status"></p></details><p class="muted" style="font-size:13px;margin-top:12px">Files are generated on your device. Nothing is sent unless you explicitly choose Submit project inquiry. You may save a private copy before submitting. If direct submission is unavailable, attach your exported files to an email you choose to send to PEIS. Do not include credentials, payment details, confidential records or sensitive personal information.</p><p class="quote-handoff"><a href="mailto:todd@peisintel.com?subject=PEIS%20Project%20Quote">Email todd@peisintel.com instead</a> — attach your exported files manually if direct submission is unavailable. <a href="privacy.html">Read the privacy policy</a>.</p><p id="exportStatus" class="status" role="status"></p></details></section>
 </div>
@@ -283,7 +283,7 @@ button.secondary,button.remove{background:#142840;border-color:#607782;color:var
 <div><h2>Products</h2><a href="peis-overview.html">PEIS</a><a href="lucevia.html">Lucevia</a><a href="validation.html">PEIS validation</a><a href="security.html">PEIS security</a></div>
 <div><h2>Company</h2><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="beta-terms.html">Beta terms</a></div>
 </div><div class="corp-wrap corp-footer-bottom">&copy; 2026 PEIS Intelligence LLC. All rights reserved.</div><div class="corp-wrap"><a class="pm-toolkit-link" href="motion-studio.html">Interactive motion demonstration</a></div></footer><div class="mobile-price"><div><small>Estimated PEIS charges</small><strong id="mobileTotal">Choose a package</strong></div><a href="#estimate">View estimate</a></div><pre id="printReport"></pre>
-<noscript><div class="shell note warn">JavaScript is needed to calculate your estimate and submit your inquiry. You may email todd@peisintel.com directly instead. Open this page in a browser with JavaScript enabled.</div></noscript><script>
+<noscript><div class="shell note warn">JavaScript is needed to calculate your estimate and submit your inquiry. You may email todd@peisintel.com directly instead. Open this page in a browser with JavaScript enabled.</div></noscript><script src="js/peis-inquiry-config.js"></script><script>
 'use strict';
 const cats=[{id:'website',name:'Website',desc:'Business sites, redesign and online storefronts'},{id:'desktop',name:'Desktop software',desc:'Estimators, spreadsheets and standalone tools'},{id:'private',name:'Private or mobile app',desc:'Portals, scheduling and mobile applications'}];
 const P=[
@@ -543,17 +543,17 @@ function importState(data){
  state=next;for(const k of baseFields)$(k).value=state.form[k];$('customFlag').checked=state.custom;$('ack').checked=state.ack;$('sendConsent').checked=false;renderPricing();drawModules('feature','features','extraFeatures');drawModules('screen','screens','screens');drawModules('workflow','workflows','workflows');drawPurchases();update();
 }
 
-// Public FormSubmit routing address (not a secret credential). Keep disabled until
+// Public Web3Forms routing identifier (not a secret credential). Keep disabled until
 // the owner authorizes the processor and an actual delivered email is verified.
-const QUOTE_SUBMISSION_ENABLED=true;
-const QUOTE_ROUTE='https://formsubmit.co/ajax/todd@peisintel.com';
-const QUOTE_HOSTED_ROUTE='https://formsubmit.co/todd@peisintel.com';
+const QUOTE_ACCESS_KEY=window.PEIS_INQUIRY_ACCESS_KEY||'';
+const QUOTE_SUBMISSION_ENABLED=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(QUOTE_ACCESS_KEY);
+const QUOTE_ROUTE='https://api.web3forms.com/submit';
 const QUOTE_PAYLOAD_LIMIT=80*1024;
 let inquirySending=false,lastInquiryAttempt='',lastInquiryRef='',lastAcceptedInquiry='';
 function inquiryFingerprint(){return JSON.stringify({category:state.category,packageId:state.packageId,add:state.add,guide:state.guide,maintenance:state.maintenance,custom:state.custom,intake:publicIntake()});}
 function refreshInquiryButton(){
  const b=$('sendInquiry');
- b.disabled=!QUOTE_SUBMISSION_ENABLED||inquirySending||!!(lastAcceptedInquiry&&lastAcceptedInquiry===inquiryFingerprint());
+ b.disabled=inquirySending||!!(lastAcceptedInquiry&&lastAcceptedInquiry===inquiryFingerprint());
  b.textContent=inquirySending?'Submitting…':(lastAcceptedInquiry&&lastAcceptedInquiry===inquiryFingerprint()?'Inquiry submitted':'Submit project inquiry');
 }
 function inquiryProblems(t){
@@ -590,19 +590,19 @@ function inquiryPayload(reference,t,missing){
  // or cached inactive requirements. The summary names all unanswered questions.
  const detailed=missing.length?'Preliminary inquiry — further discovery required':'Detailed intake provided — review and confirmation required';
  const project=(state.form.project||'').trim()||'To be discussed';
- return {_subject:'PEIS project inquiry '+reference,_template:'table',
-  _honey:$('inquiryHoney').value,name:state.form.contact.trim(),email:state.form.email.trim(),
+ return {access_key:QUOTE_ACCESS_KEY,subject:'PEIS project inquiry '+reference,from_name:'PEIS Intelligence Website',
+  botcheck:false,name:state.form.contact.trim(),email:state.form.email.trim(),replyto:state.form.email.trim(),
   reference,organization:state.form.business.trim(),project,
   requested_service:t.p?cats.find(x=>x.id===state.category).name:'Discuss during consultation (no package chosen)',
   package:t.p?.name||'Not selected — recommend during consultation',
   preliminary_estimate:t.ready?range(...t.known):'Individual discussion required',
   intake_status:detailed,
   contact_preference:(state.form.contactPreference||'').trim()||'Not specified',
-  project_intake:compactInquiry(t),
+  message:compactInquiry(t),
   consent:'Customer explicitly authorized delivery and contact; preliminary inquiry, no agreement or payment.'};
 }
 async function sendProjectInquiry(){
- if(!QUOTE_SUBMISSION_ENABLED){inquiryNotice('Direct submission is not available. Please save your intake and email todd@peisintel.com.');return;}
+ if(!QUOTE_SUBMISSION_ENABLED){$('emailFallback').hidden=false;inquiryNotice('Direct submission is not available. Please save your intake and email todd@peisintel.com.');return;}
  if(inquirySending)return;
  sync();const {t,missing}=update();const problems=inquiryProblems(t);
  if(problems.length){inquiryNotice('Please complete or correct: '+problems.join('; ')+'. You do not need to answer the optional design and workflow questions.');return;}
@@ -612,19 +612,20 @@ async function sendProjectInquiry(){
  if(fp!==lastInquiryAttempt){lastInquiryAttempt=fp;lastInquiryRef=createInquiryReference();}
  const ref=lastInquiryRef;const payload=inquiryPayload(ref,t,missing);const body=JSON.stringify(payload);
  if(new Blob([body]).size>QUOTE_PAYLOAD_LIMIT){inquiryNotice('Your inquiry is too large for reliable email-form delivery. No data was sent. Download the full intake and email it to todd@peisintel.com.');return;}
- inquirySending=true;$('hostedFallback').hidden=true;refreshInquiryButton();inquiryNotice('Submitting your inquiry…');
+ inquirySending=true;$('emailFallback').hidden=true;refreshInquiryButton();inquiryNotice('Submitting your inquiry…');
  const abort=new AbortController();const timer=setTimeout(()=>abort.abort(),25000);
  try{
   const response=await fetch(QUOTE_ROUTE,{method:'POST',mode:'cors',credentials:'omit',redirect:'error',headers:{'Content-Type':'application/json','Accept':'application/json'},body,signal:abort.signal});
   if(!response.ok)throw Error('HTTP_'+response.status);
   let result;try{result=await response.json();}catch{throw Error('INVALID_RESPONSE');}
-  if(typeof result?.message==='string'&&/activat|verify|confirm/i.test(result.message))throw Error('ACTIVATION');
-  if(!response.ok||!(result?.success===true||result?.success==='true')||typeof result.message!=='string'||/activat|captcha|error|fail|invalid|not sent|verify|confirm/i.test(result.message)||!/submit(?:ted)? successfully|successfully submit(?:ted)?|successfully sent|sent successfully/i.test(result.message))throw Error('Delivery was not acknowledged.');
+  const message=typeof result?.body?.message==='string'?result.body.message:typeof result?.message==='string'?result.message:'';
+  if(!response.ok||result?.success!==true||!/email sent successfully|form submitted successfully|successfully sent|successfully submitted/i.test(message)||/error|fail|invalid|not sent|spam|captcha|verify/i.test(message))throw Error('Delivery was not acknowledged.');
   lastAcceptedInquiry=fp;
   inquiryNotice('Your inquiry was accepted for email delivery. Reference: '+ref+'. Todd will contact you to discuss the details. Please keep a copy; if you do not hear back, email todd@peisintel.com with this reference.',true);
  }catch(err){
-  $('hostedFallback').hidden=false;
-  const reason=err.message==='ACTIVATION'?'The email service requests activation. ':err.message.startsWith('HTTP_')?'The email service returned an error ('+err.message.slice(5)+'). ':err.message==='INVALID_RESPONSE'?'The email service returned an unexpected response. ':err.name==='AbortError'?'The email service did not respond in time. ':err.message==='Delivery was not acknowledged.'?'The email service has not acknowledged delivery. ':'The email service could not be reached. ';
+  $('emailFallback').hidden=false;
+  $('emailFallbackLink').href='mailto:todd@peisintel.com?subject='+encodeURIComponent('PEIS project inquiry '+ref)+'&body='+encodeURIComponent('Reference: '+ref+'\n'+compactInquiry(t).slice(0,1100)+'\n\nIf needed, attach the full saved intake.');
+  const reason=err.message==='HTTP_429'?'The email service is temporarily rate-limited. Please use the email alternative rather than repeatedly retrying. ':err.message.startsWith('HTTP_')?'The email service returned an error ('+err.message.slice(5)+'). ':err.message==='INVALID_RESPONSE'?'The email service returned an unexpected response. ':err.name==='AbortError'?'The email service did not respond in time. ':err.message==='Delivery was not acknowledged.'?'The email service has not acknowledged delivery. ':'The email service could not be reached. ';
   inquiryNotice(reason+'Your answers are still here. Reference: '+ref+'. Save or email your inquiry to todd@peisintel.com, or retry once. A delayed delivery may still arrive.');
  }finally{clearTimeout(timer);inquirySending=false;refreshInquiryButton();}
 }
@@ -635,13 +636,6 @@ $('addPurchase').addEventListener('click',()=>{state.purchases.push({id:uid(),na
 $('downloadJson').addEventListener('click',()=>{const data=exportData();download(JSON.stringify(data,null,2),fileBase()+'.json','application/json');});$('downloadText').addEventListener('click',()=>download(summaryText(),fileBase()+'.txt','text/plain;charset=utf-8'));
 function restoreIntakeText(text){if(new Blob([text]).size>25*1024*1024)throw Error('Intake file exceeds 25 MB. Contact PEIS instead of discarding any answers.');importState(JSON.parse(text));}
 $('sendInquiry').addEventListener('click',sendProjectInquiry);
-$('hostedSubmit').addEventListener('click',()=>{
- sync();const {t,missing}=update();const problems=inquiryProblems(t);if(problems.length||$('inquiryHoney').value){inquiryNotice('Please review the required fields and consent before retrying.');return;}
- const fp=inquiryFingerprint();if(fp===lastAcceptedInquiry){inquiryNotice('This inquiry was already accepted. Reference: '+lastInquiryRef,true);return;}
- if(fp!==lastInquiryAttempt){lastInquiryAttempt=fp;lastInquiryRef=createInquiryReference();}
- const payload=inquiryPayload(lastInquiryRef,t,missing);if(new Blob([JSON.stringify(payload)]).size>QUOTE_PAYLOAD_LIMIT){inquiryNotice('Inquiry too large. Please save and email your intake.');return;}
- const form=document.createElement('form');form.method='POST';form.action=QUOTE_HOSTED_ROUTE;form.target='_blank';form.hidden=true;form.rel='noopener';for(const [name,value] of Object.entries(payload)){const field=document.createElement('input');field.type='hidden';field.name=name;field.value=String(value);form.append(field);}document.body.append(form);form.submit();form.remove();inquiryNotice('The email service opened in a new tab. Follow its instructions and keep your reference: '+lastInquiryRef+'. Delivery has not yet been confirmed.');
-});
 $('sendConsent').addEventListener('change',refreshInquiryButton);
 $('showJson').addEventListener('click',()=>{$('transferData').value=JSON.stringify(exportData(),null,2);$('transferStatus').textContent='Editable intake data shown. Copy it to a private file to resume later.';$('transferData').focus();});
 $('showSummary').addEventListener('click',()=>{$('transferData').value=summaryText();$('transferStatus').textContent='Readable summary shown. Copy it to your own document or use Print / save PDF.';$('transferData').focus();});
@@ -655,4 +649,4 @@ const prePackage=P.find(p=>p.id===prefill.get('package'));
 if(prePackage){$('advancedIntake').open=true;state.category=prePackage.cat;state.packageId=prePackage.id;const chosen=new Set((prefill.get('features')||'').split(','));for(const item of A){if(chosen.has(item.id)&&item.allowed.includes(prePackage.cat)&&!prePackage.included.includes(item.id))state.add[item.id]='1';}}
 document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{const target=document.getElementById(link.getAttribute('href').slice(1));if(target&&$('advancedIntake').contains(target))$('advancedIntake').open=true;}));
 renderPricing();drawModules('screen','screens','screens');drawModules('workflow','workflows','workflows');drawPurchases();update();
-</script></body></html>
+</script><script src="js/peis-analytics.js" defer></script></body></html>
